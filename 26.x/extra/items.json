@@ -1,0 +1,20 @@
+[
+{"id": "MEDIUM_FLUFFY_BARREL", "base": "barrel", "model": {"type": "model", "model": "fluffymachines:barrels/medium_fluffy_barrel"}},
+{"id": "SMALL_FLUFFY_BARREL", "base": "beehive", "model": {"type": "model", "model": "fluffymachines:barrels/small_fluffy_barrel"}},
+{"id": "BASIC_PANEL", "base": "blue_glazed_terracotta", "model": {"type": "model", "model": "infinityexpansion:machines/solar_panel"}},
+{"id": "MINI_FLUFFY_BARREL", "base": "composter", "model": {"type": "model", "model": "fluffymachines:barrels/mini_fluffy_barrel"}},
+{"id": "MASSIVE_FLUFFY_BARREL", "base": "crying_obsidian", "model": {"type": "model", "model": "fluffymachines:barrels/massive_fluffy_barrel"}},
+{"id": "BASIC_STRAINER", "base": "fishing_rod", "model": {"type": "model", "model": "infinityexpansion:tools/strainer_1"}, "data": {"PublicBukkitValues": {"infinityexpansion:strainer_speed": 1, "slimefun:slimefun_item": "BASIC_STRAINER"}}},
+{"id": "ADVANCED_STRAINER", "base": "fishing_rod", "model": {"type": "model", "model": "infinityexpansion:tools/strainer_2"}, "data": {"PublicBukkitValues": {"infinityexpansion:strainer_speed": 4, "slimefun:slimefun_item": "ADVANCED_STRAINER"}}},
+{"id": "REINFORCED_STRAINER", "base": "fishing_rod", "model": {"type": "model", "model": "infinityexpansion:tools/strainer_3"}, "data": {"PublicBukkitValues": {"infinityexpansion:strainer_speed": 20, "slimefun:slimefun_item": "REINFORCED_STRAINER"}}},
+{"id": "HELICOPTER_HAT", "base": "leather_helmet", "model": {"type": "model", "model": "fluffymachines:misc/helicopter_hat", "tints": [{"type": "minecraft:dye", "default": -6265536}]}},
+{"id": "INFINITE_PANEL", "base": "light_blue_glazed_terracotta", "model": {"type": "model", "model": "infinityexpansion:machines/infinity_panel"}},
+{"id": "VOID_PANEL", "base": "light_gray_glazed_terracotta", "model": {"type": "model", "model": "infinityexpansion:machines/void_panel"}},
+{"id": "LARGE_FLUFFY_BARREL", "base": "lodestone", "model": {"type": "model", "model": "fluffymachines:barrels/large_fluffy_barrel"}},
+{"id": "AMBER", "base": "player_head", "model": {"type": "model", "model": "slimy_tree_taps:materials/amber"}},
+{"id": "ADVANCED_PANEL", "base": "red_glazed_terracotta", "model": {"type": "model", "model": "infinityexpansion:machines/solar_panel_2"}},
+{"id": "BOTTOMLESS_FLUFFY_BARREL", "base": "respawn_anchor", "model": {"type": "model", "model": "fluffymachines:barrels/bottomless_fluffy_barrel"}},
+{"id": "STRAINER_BASE", "base": "sandstone_wall", "model": {"type": "model", "model": "infinityexpansion:machines/strainer_base"}},
+{"id": "BIG_FLUFFY_BARREL", "base": "smoker", "model": {"type": "model", "model": "fluffymachines:barrels/big_fluffy_barrel"}},
+{"id": "CELESTIAL_PANEL", "base": "yellow_glazed_terracotta", "model": {"type": "model", "model": "infinityexpansion:machines/solar_panel_3"}}
+]

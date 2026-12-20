@@ -1,9 +1,13 @@
 """Build a Minecraft 26.2 / 26.3 version of the Slimefun Resourcepack that does not need item-models.yml.
 
 The official release picks a texture by the custom_model_data number the server sends. Minecraft 1.21.5+ can also
-pick a model by the exact item name, so this script adds the names (names.json) as a second rule:
+pick a model by any other item data, so this script adds two more rules:
 
-    number from item-models.yml  ->  item name  ->  vanilla look
+    number from item-models.yml  ->  Slimefun ID  ->  item name  ->  vanilla look
+
+Every Slimefun item carries its ID, so it also matches renamed items (the method of the v2.4 pack by AlmostPanda).
+The ID rule needs the complete item data, so items that store something extra (charge, owner) are found by name.
+extra/ holds textures that are not in the official release.
 
     python build.py <Slimefun-ResourcePack.zip> <item-models.zip> <Minecraft 26.2 client jar> <output.zip>
 
@@ -19,7 +23,10 @@ from pathlib import Path
 release, models_zip, client, output = map(Path, sys.argv[1:5])
 OVERLAY = "ia_overlay_1_21_6_plus/"
 ITEMS = "assets/minecraft/items/"
-NAMES = json.loads((Path(__file__).parent / "names.json").read_text(encoding="utf8"))
+HERE = Path(__file__).parent
+NAMES = json.loads((HERE / "names.json").read_text(encoding="utf8"))
+EXTRA = json.loads((HERE / "extra/items.json").read_text(encoding="utf8"))
+CHAIN = 40  # base items with at most this many IDs also get a rule that ignores extra item data
 
 
 def dump(data):
@@ -53,17 +60,48 @@ for base, rows in entries.items():
     for number, model in rows.items():
         by_number.setdefault(number, []).append((base, model))
 
+atlas = json.loads(files["assets/minecraft/atlases/blocks.json"])
+for f in sorted((HERE / "extra/assets").rglob("*")):
+    if f.is_file():
+        n = f.relative_to(HERE / "extra").as_posix()
+        files[n] = f.read_bytes()
+        if n.endswith(".png"):
+            _, space, _, path = n.split("/", 3)
+            atlas["sources"].append({"type": "minecraft:single", "resource": f"{space}:{path[:-4]}"})
+files["assets/minecraft/atlases/blocks.json"] = dump(atlas).encode("utf8")
+
+
+def from_pack(model):
+    """False for models that only point at a vanilla model."""
+    return re.search(r'"(?:model|base)":"(?!minecraft:)[a-z0-9_.-]+:', dump(model)) is not None
+
+
+def pick(found, base):
+    """A number can sit on several base items, and some of them only show the vanilla model."""
+    return max(found, key=lambda bm: (from_pack(bm[1]), bm[0] == base))
+
+
+by_id = collections.defaultdict(dict)  # base item -> {exact item data: (id, model)}
+
+
+def add_id(base, item, model, data=None):
+    if from_pack(model):
+        for d in [{"PublicBukkitValues": {"slimefun:slimefun_item": item}}] + ([data] if data else []):
+            by_id[base].setdefault(json.dumps(d, sort_keys=True), (item, model))
+
+
 cases = collections.defaultdict(lambda: collections.defaultdict(list))  # base item -> exact name -> [(lore, model)]
 check = []
 skipped, shared = [], []
 for item, seen in NAMES.items():
-    found = by_number.get(ids.get(item, 0))
+    found = by_number.get(ids.get(item, 0)) or [(e["base"], e["model"]) for e in EXTRA if e["id"] == item]
     if not found:
         skipped.append(item)
         continue
     for row in seen:
         base = row["base"].removeprefix("minecraft:")
-        model = next((m for b, m in found if b == base), found[0][1])
+        number_base, model = pick(found, base)
+        add_id(base, item, model, row.get("data"))
         key = json.dumps(row["name"], sort_keys=True)
         lore = row.get("lore")
         if any(old == lore or model == m for old, m in cases[base][key]):
@@ -74,8 +112,18 @@ for item, seen in NAMES.items():
             shared.append(item)
             continue
         cases[base][key].append((lore, model))
-        check.append({**({"lore": lore} if lore else {}), "id": item, "base": base, "name": row["name"], "number": ids[item],
-                      "numberBase": base if any(b == base for b, _ in found) else found[0][0]})
+        check.append({**({"lore": lore} if lore else {}), "id": item, "base": base, "name": row["name"], "number": ids.get(item, 0),
+                      "numberBase": number_base, "custom": from_pack(model),
+                      "data": row.get("data") or {"PublicBukkitValues": {"slimefun:slimefun_item": item}}})
+
+# IDs whose name is not known still work on the base items the official release uses
+for item, number in ids.items():
+    for base, model in by_number.get(number, []):
+        add_id(base, item, model)
+for e in EXTRA:
+    add_id(e["base"], e["id"], e["model"], e.get("data"))
+for c in check:
+    c["chain"] = c["custom"] and len({i for i, _ in by_id[c["base"]].values()}) <= CHAIN
 
 
 def by_lore(rows):
@@ -87,13 +135,24 @@ def by_lore(rows):
 
 
 with zipfile.ZipFile(client) as jar:
-    for base in sorted(set(entries) | set(cases)):
+    for base in sorted(set(entries) | set(cases) | set(by_id)):
         vanilla = json.loads(jar.read(f"{ITEMS}{base}.json"))
         model = vanilla["model"]
+        single = {i: m for i, m in by_id[base].values()}
+        if len(single) <= CHAIN:
+            for i, m in single.items():
+                model = {"type": "minecraft:condition", "property": "minecraft:component",
+                         "predicate": "minecraft:custom_data",
+                         "value": {"PublicBukkitValues": {"slimefun:slimefun_item": i}},
+                         "on_true": m, "on_false": model}
         if cases[base]:
             model = {"type": "minecraft:select", "property": "minecraft:component",
                      "component": "minecraft:custom_name", "fallback": model,
                      "cases": [{"when": json.loads(k), "model": by_lore(rows)} for k, rows in cases[base].items()]}
+        if by_id[base]:
+            model = {"type": "minecraft:select", "property": "minecraft:component",
+                     "component": "minecraft:custom_data", "fallback": model,
+                     "cases": [{"when": json.loads(k), "model": m} for k, (_, m) in by_id[base].items()]}
         if base in entries:
             model = {"type": "minecraft:range_dispatch", "property": "minecraft:custom_model_data", "index": 0,
                      "fallback": model,
@@ -122,7 +181,7 @@ with zipfile.ZipFile(output, "w", zipfile.ZIP_DEFLATED, compresslevel=9) as z:
     for n in sorted(files):
         z.writestr(zipfile.ZipInfo(n, (2025, 1, 1, 0, 0, 0)), files[n], zipfile.ZIP_DEFLATED, 9)
 output.with_suffix(".check.json").write_text(dump(check), encoding="utf8")
-print(f"{len({c['id'] for c in check})} items by name, {sum(map(len, entries.values()))} by number, "
+print(f"{len({i for d in by_id.values() for i, _ in d.values()})} IDs, {len({c['id'] for c in check})} items by name, {sum(map(len, entries.values()))} by number, "
       f"{len(set(entries) | set(cases))} base items, {fixed} particle textures filled in")
 print("no texture in the pack:", len(skipped), skipped[:10])
 print("same name and lore as another item, first one wins:", len(shared), shared)

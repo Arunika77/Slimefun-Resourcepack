@@ -3,16 +3,20 @@
 This folder turns the official [v1.9.0 release](https://github.com/xMikux/Slimefun-Resourcepack/releases) into a pack
 that loads on Minecraft 26.2 and 26.3 and **does not need `item-models.yml` on the server**.
 
-All textures belong to their original authors, see the credits in the main README and in `pack.mcmeta`. This folder only
-contains the build script and a list of item names.
+All textures belong to their original authors, see the credits in the main README and in `pack.mcmeta`. This folder
+contains the build script, a list of item names, and in `extra/` a few textures that are not in the official release.
 
 ## What is different
 
 - The official pack picks a texture by the `custom_model_data` number, which a server only sends after its owner installs
-  `item-models.yml`. This version also picks it by the exact item name, so it works on servers without that file. Servers
-  that do send the numbers keep working as before.
-- 1,640 items are matched by name. They come from Slimefun, InfinityExpansion2, Supreme, SlimeTinker, Cultivation,
-  ExtraGear, Bump, FluffyMachines, FoxyMachines and GeneticChickengineering.
+  `item-models.yml`. This version also looks at the Slimefun ID that every Slimefun item carries, so it works on servers
+  without that file, and on renamed or translated items. Servers that do send the numbers keep working as before.
+- Items that store extra data next to their ID (charge, owner) are found by their exact name instead.
+- 2,366 IDs are covered. They come from Slimefun, InfinityExpansion, InfinityExpansion2, Supreme, SlimeTinker,
+  Cultivation, ExtraGear, Bump, FluffyMachines, FoxyMachines, GeneticChickengineering, Gastronomicon and others.
+- New textures: the seven Fluffy Barrels and the Helicopter Hat, by AlmostPanda (Pandicka), from the
+  [v2.4 remake](https://www.curseforge.com/minecraft/texture-packs/slimefun-resourcepack). Matching by ID is also how
+  that pack works.
 - Vanilla items keep the look they have in 26.x.
 
 ## Download
@@ -33,9 +37,7 @@ Put the resulting zip in `.minecraft/resourcepacks`. The same zip works on 26.2 
 
 ## Limits
 
-- The name must match exactly, including its color. Items renamed by the server, translated items and items renamed in an
-  anvil keep their vanilla look, unless the server sends the numbers.
-- The names were recorded from one server setup. Addons that were not installed there only work by number.
-- Multiblock machines shown only in the guide are included when their name is known, the rest are not.
-- Easter Apple Pie and Christmas Apple Pie cannot be told apart, so both use the same texture.
+- An item that is renamed and also stores extra data can keep its vanilla look. This only affects base items shared by
+  more than 40 Slimefun items, mostly player heads.
+- 1,648 items were checked with data recorded from a local Paper server. The other IDs were not checked.
 - Armor that is being worn and placed blocks do not change, only items.
