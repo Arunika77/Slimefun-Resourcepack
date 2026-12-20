@@ -14,7 +14,8 @@ contains the build script, a list of item names, and in `extra/` a few textures 
 - Items that store extra data next to their ID (charge, owner) are found by their exact name instead.
 - 2,366 IDs are covered. They come from Slimefun, InfinityExpansion, InfinityExpansion2, Supreme, SlimeTinker,
   Cultivation, ExtraGear, Bump, FluffyMachines, FoxyMachines, GeneticChickengineering, Gastronomicon and others.
-- New textures: the seven Fluffy Barrels and the Helicopter Hat, by AlmostPanda (Pandicka), from the
+- New textures: the seven Fluffy Barrels, the Helicopter Hat and assembled SlimeTinker tools (drawn from the head, rod
+  and binder they are made of), by AlmostPanda (Pandicka), from the
   [v2.4 remake](https://www.curseforge.com/minecraft/texture-packs/slimefun-resourcepack). Matching by ID is also how
   that pack works.
 - Vanilla items keep the look they have in 26.x.
@@ -37,6 +38,9 @@ Put the resulting zip in `.minecraft/resourcepacks`. The same zip works on 26.2 
 
 ## Limits
 
+- Put this pack **above** packs that change tools, such as Enchantment Glows. Both replace the same item files, and the
+  game only reads the one on top, so Slimefun tools look vanilla when the other pack is higher.
+- The SlimeTinker tool rules were compared with the plugin's code but not tested in game.
 - An item that is renamed and also stores extra data can keep its vanilla look. This only affects base items shared by
   more than 40 Slimefun items, mostly player heads.
 - 1,648 items were checked with data recorded from a local Paper server. The other IDs were not checked.

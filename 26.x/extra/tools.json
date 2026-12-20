@@ -1,0 +1,4522 @@
+{
+ "AXE": {
+  "model": {
+   "models": [
+    {
+     "on_false": {
+      "on_false": {
+       "on_false": {
+        "on_false": {
+         "on_false": {
+          "on_false": {
+           "on_false": {
+            "on_false": {
+             "on_false": {
+              "on_false": {
+               "on_false": {
+                "on_false": {
+                 "on_false": {
+                  "on_false": {
+                   "on_false": {
+                    "on_false": {
+                     "on_false": {
+                      "on_false": {
+                       "on_false": {
+                        "on_false": {
+                         "on_false": {
+                          "on_false": {
+                           "on_false": {
+                            "on_false": {
+                             "on_false": {
+                              "model": "@",
+                              "type": "minecraft:model"
+                             },
+                             "on_true": {
+                              "model": "slimetinker:tools/rod/axe/smithium",
+                              "type": "minecraft:model"
+                             },
+                             "predicate": "minecraft:custom_data",
+                             "property": "minecraft:component",
+                             "type": "minecraft:condition",
+                             "value": {
+                              "PublicBukkitValues": {
+                               "slimetinker:st_material_rod": "SMITHIUM"
+                              }
+                             }
+                            },
+                            "on_true": {
+                             "model": "slimetinker:tools/rod/axe/redstone_alloy",
+                             "type": "minecraft:model"
+                            },
+                            "predicate": "minecraft:custom_data",
+                            "property": "minecraft:component",
+                            "type": "minecraft:condition",
+                            "value": {
+                             "PublicBukkitValues": {
+                              "slimetinker:st_material_rod": "REDSTONE_ALLOY"
+                             }
+                            }
+                           },
+                           "on_true": {
+                            "model": "slimetinker:tools/rod/axe/reinforced_alloy",
+                            "type": "minecraft:model"
+                           },
+                           "predicate": "minecraft:custom_data",
+                           "property": "minecraft:component",
+                           "type": "minecraft:condition",
+                           "value": {
+                            "PublicBukkitValues": {
+                             "slimetinker:st_material_rod": "REINFORCED_ALLOY"
+                            }
+                           }
+                          },
+                          "on_true": {
+                           "model": "slimetinker:tools/rod/axe/cobalt",
+                           "type": "minecraft:model"
+                          },
+                          "predicate": "minecraft:custom_data",
+                          "property": "minecraft:component",
+                          "type": "minecraft:condition",
+                          "value": {
+                           "PublicBukkitValues": {
+                            "slimetinker:st_material_rod": "COBALT"
+                           }
+                          }
+                         },
+                         "on_true": {
+                          "model": "slimetinker:tools/rod/axe/nickel",
+                          "type": "minecraft:model"
+                         },
+                         "predicate": "minecraft:custom_data",
+                         "property": "minecraft:component",
+                         "type": "minecraft:condition",
+                         "value": {
+                          "PublicBukkitValues": {
+                           "slimetinker:st_material_rod": "NICKEL"
+                          }
+                         }
+                        },
+                        "on_true": {
+                         "model": "slimetinker:tools/rod/axe/aluminum_brass",
+                         "type": "minecraft:model"
+                        },
+                        "predicate": "minecraft:custom_data",
+                        "property": "minecraft:component",
+                        "type": "minecraft:condition",
+                        "value": {
+                         "PublicBukkitValues": {
+                          "slimetinker:st_material_rod": "ALUMINUM_BRASS"
+                         }
+                        }
+                       },
+                       "on_true": {
+                        "model": "slimetinker:tools/rod/axe/brass",
+                        "type": "minecraft:model"
+                       },
+                       "predicate": "minecraft:custom_data",
+                       "property": "minecraft:component",
+                       "type": "minecraft:condition",
+                       "value": {
+                        "PublicBukkitValues": {
+                         "slimetinker:st_material_rod": "BRASS"
+                        }
+                       }
+                      },
+                      "on_true": {
+                       "model": "slimetinker:tools/rod/axe/billon",
+                       "type": "minecraft:model"
+                      },
+                      "predicate": "minecraft:custom_data",
+                      "property": "minecraft:component",
+                      "type": "minecraft:condition",
+                      "value": {
+                       "PublicBukkitValues": {
+                        "slimetinker:st_material_rod": "BILLON"
+                       }
+                      }
+                     },
+                     "on_true": {
+                      "model": "slimetinker:tools/rod/axe/solder",
+                      "type": "minecraft:model"
+                     },
+                     "predicate": "minecraft:custom_data",
+                     "property": "minecraft:component",
+                     "type": "minecraft:condition",
+                     "value": {
+                      "PublicBukkitValues": {
+                       "slimetinker:st_material_rod": "SOLDER"
+                      }
+                     }
+                    },
+                    "on_true": {
+                     "model": "slimetinker:tools/rod/axe/corinthian_bronze",
+                     "type": "minecraft:model"
+                    },
+                    "predicate": "minecraft:custom_data",
+                    "property": "minecraft:component",
+                    "type": "minecraft:condition",
+                    "value": {
+                     "PublicBukkitValues": {
+                      "slimetinker:st_material_rod": "CORINTHIAN_BRONZE"
+                     }
+                    }
+                   },
+                   "on_true": {
+                    "model": "slimetinker:tools/rod/axe/hardened_metal",
+                    "type": "minecraft:model"
+                   },
+                   "predicate": "minecraft:custom_data",
+                   "property": "minecraft:component",
+                   "type": "minecraft:condition",
+                   "value": {
+                    "PublicBukkitValues": {
+                     "slimetinker:st_material_rod": "HARDENED_METAL"
+                    }
+                   }
+                  },
+                  "on_true": {
+                   "model": "slimetinker:tools/rod/axe/aluminum_bronze",
+                   "type": "minecraft:model"
+                  },
+                  "predicate": "minecraft:custom_data",
+                  "property": "minecraft:component",
+                  "type": "minecraft:condition",
+                  "value": {
+                   "PublicBukkitValues": {
+                    "slimetinker:st_material_rod": "ALUMINUM_BRONZE"
+                   }
+                  }
+                 },
+                 "on_true": {
+                  "model": "slimetinker:tools/rod/axe/bronze",
+                  "type": "minecraft:model"
+                 },
+                 "predicate": "minecraft:custom_data",
+                 "property": "minecraft:component",
+                 "type": "minecraft:condition",
+                 "value": {
+                  "PublicBukkitValues": {
+                   "slimetinker:st_material_rod": "BRONZE"
+                  }
+                 }
+                },
+                "on_true": {
+                 "model": "slimetinker:tools/rod/axe/duralium",
+                 "type": "minecraft:model"
+                },
+                "predicate": "minecraft:custom_data",
+                "property": "minecraft:component",
+                "type": "minecraft:condition",
+                "value": {
+                 "PublicBukkitValues": {
+                  "slimetinker:st_material_rod": "DURALIUM"
+                 }
+                }
+               },
+               "on_true": {
+                "model": "slimetinker:tools/rod/axe/damascus_steel",
+                "type": "minecraft:model"
+               },
+               "predicate": "minecraft:custom_data",
+               "property": "minecraft:component",
+               "type": "minecraft:condition",
+               "value": {
+                "PublicBukkitValues": {
+                 "slimetinker:st_material_rod": "DAMASCUS_STEEL"
+                }
+               }
+              },
+              "on_true": {
+               "model": "slimetinker:tools/rod/axe/steel",
+               "type": "minecraft:model"
+              },
+              "predicate": "minecraft:custom_data",
+              "property": "minecraft:component",
+              "type": "minecraft:condition",
+              "value": {
+               "PublicBukkitValues": {
+                "slimetinker:st_material_rod": "STEEL"
+               }
+              }
+             },
+             "on_true": {
+              "model": "slimetinker:tools/rod/axe/magnesium",
+              "type": "minecraft:model"
+             },
+             "predicate": "minecraft:custom_data",
+             "property": "minecraft:component",
+             "type": "minecraft:condition",
+             "value": {
+              "PublicBukkitValues": {
+               "slimetinker:st_material_rod": "MAGNESIUM"
+              }
+             }
+            },
+            "on_true": {
+             "model": "slimetinker:tools/rod/axe/zinc",
+             "type": "minecraft:model"
+            },
+            "predicate": "minecraft:custom_data",
+            "property": "minecraft:component",
+            "type": "minecraft:condition",
+            "value": {
+             "PublicBukkitValues": {
+              "slimetinker:st_material_rod": "ZINC"
+             }
+            }
+           },
+           "on_true": {
+            "model": "slimetinker:tools/rod/axe/tin",
+            "type": "minecraft:model"
+           },
+           "predicate": "minecraft:custom_data",
+           "property": "minecraft:component",
+           "type": "minecraft:condition",
+           "value": {
+            "PublicBukkitValues": {
+             "slimetinker:st_material_rod": "TIN"
+            }
+           }
+          },
+          "on_true": {
+           "model": "slimetinker:tools/rod/axe/aluminum",
+           "type": "minecraft:model"
+          },
+          "predicate": "minecraft:custom_data",
+          "property": "minecraft:component",
+          "type": "minecraft:condition",
+          "value": {
+           "PublicBukkitValues": {
+            "slimetinker:st_material_rod": "ALUMINUM"
+           }
+          }
+         },
+         "on_true": {
+          "model": "slimetinker:tools/rod/axe/silver",
+          "type": "minecraft:model"
+         },
+         "predicate": "minecraft:custom_data",
+         "property": "minecraft:component",
+         "type": "minecraft:condition",
+         "value": {
+          "PublicBukkitValues": {
+           "slimetinker:st_material_rod": "SILVER"
+          }
+         }
+        },
+        "on_true": {
+         "model": "slimetinker:tools/rod/axe/lead",
+         "type": "minecraft:model"
+        },
+        "predicate": "minecraft:custom_data",
+        "property": "minecraft:component",
+        "type": "minecraft:condition",
+        "value": {
+         "PublicBukkitValues": {
+          "slimetinker:st_material_rod": "LEAD"
+         }
+        }
+       },
+       "on_true": {
+        "model": "slimetinker:tools/rod/axe/copper",
+        "type": "minecraft:model"
+       },
+       "predicate": "minecraft:custom_data",
+       "property": "minecraft:component",
+       "type": "minecraft:condition",
+       "value": {
+        "PublicBukkitValues": {
+         "slimetinker:st_material_rod": "COPPER"
+        }
+       }
+      },
+      "on_true": {
+       "model": "slimetinker:tools/rod/axe/gold",
+       "type": "minecraft:model"
+      },
+      "predicate": "minecraft:custom_data",
+      "property": "minecraft:component",
+      "type": "minecraft:condition",
+      "value": {
+       "PublicBukkitValues": {
+        "slimetinker:st_material_rod": "GOLD"
+       }
+      }
+     },
+     "on_true": {
+      "model": "slimetinker:tools/rod/axe/iron",
+      "type": "minecraft:model"
+     },
+     "predicate": "minecraft:custom_data",
+     "property": "minecraft:component",
+     "type": "minecraft:condition",
+     "value": {
+      "PublicBukkitValues": {
+       "slimetinker:st_material_rod": "IRON"
+      }
+     }
+    },
+    {
+     "on_false": {
+      "on_false": {
+       "on_false": {
+        "on_false": {
+         "on_false": {
+          "on_false": {
+           "on_false": {
+            "on_false": {
+             "on_false": {
+              "on_false": {
+               "on_false": {
+                "on_false": {
+                 "on_false": {
+                  "on_false": {
+                   "on_false": {
+                    "on_false": {
+                     "on_false": {
+                      "on_false": {
+                       "on_false": {
+                        "on_false": {
+                         "on_false": {
+                          "on_false": {
+                           "on_false": {
+                            "on_false": {
+                             "on_false": {
+                              "on_false": {
+                               "on_false": {
+                                "model": "@",
+                                "type": "minecraft:model"
+                               },
+                               "on_true": {
+                                "model": "slimetinker:tools/head/axe/smithium",
+                                "type": "minecraft:model"
+                               },
+                               "predicate": "minecraft:custom_data",
+                               "property": "minecraft:component",
+                               "type": "minecraft:condition",
+                               "value": {
+                                "PublicBukkitValues": {
+                                 "slimetinker:st_material_head": "SMITHIUM"
+                                }
+                               }
+                              },
+                              "on_true": {
+                               "model": "slimetinker:tools/head/axe/niceinium",
+                               "type": "minecraft:model"
+                              },
+                              "predicate": "minecraft:custom_data",
+                              "property": "minecraft:component",
+                              "type": "minecraft:condition",
+                              "value": {
+                               "PublicBukkitValues": {
+                                "slimetinker:st_material_head": "NICEINIUM"
+                               }
+                              }
+                             },
+                             "on_true": {
+                              "model": "slimetinker:tools/head/axe/boomerite",
+                              "type": "minecraft:model"
+                             },
+                             "predicate": "minecraft:custom_data",
+                             "property": "minecraft:component",
+                             "type": "minecraft:condition",
+                             "value": {
+                              "PublicBukkitValues": {
+                               "slimetinker:st_material_head": "BOOMERITE"
+                              }
+                             }
+                            },
+                            "on_true": {
+                             "model": "slimetinker:tools/head/axe/ferrosilicon",
+                             "type": "minecraft:model"
+                            },
+                            "predicate": "minecraft:custom_data",
+                            "property": "minecraft:component",
+                            "type": "minecraft:condition",
+                            "value": {
+                             "PublicBukkitValues": {
+                              "slimetinker:st_material_head": "FERROSILICON"
+                             }
+                            }
+                           },
+                           "on_true": {
+                            "model": "slimetinker:tools/head/axe/reinforced_alloy",
+                            "type": "minecraft:model"
+                           },
+                           "predicate": "minecraft:custom_data",
+                           "property": "minecraft:component",
+                           "type": "minecraft:condition",
+                           "value": {
+                            "PublicBukkitValues": {
+                             "slimetinker:st_material_head": "REINFORCED_ALLOY"
+                            }
+                           }
+                          },
+                          "on_true": {
+                           "model": "slimetinker:tools/head/axe/cobalt",
+                           "type": "minecraft:model"
+                          },
+                          "predicate": "minecraft:custom_data",
+                          "property": "minecraft:component",
+                          "type": "minecraft:condition",
+                          "value": {
+                           "PublicBukkitValues": {
+                            "slimetinker:st_material_head": "COBALT"
+                           }
+                          }
+                         },
+                         "on_true": {
+                          "model": "slimetinker:tools/head/axe/nickel",
+                          "type": "minecraft:model"
+                         },
+                         "predicate": "minecraft:custom_data",
+                         "property": "minecraft:component",
+                         "type": "minecraft:condition",
+                         "value": {
+                          "PublicBukkitValues": {
+                           "slimetinker:st_material_head": "NICKEL"
+                          }
+                         }
+                        },
+                        "on_true": {
+                         "model": "slimetinker:tools/head/axe/aluminum_brass",
+                         "type": "minecraft:model"
+                        },
+                        "predicate": "minecraft:custom_data",
+                        "property": "minecraft:component",
+                        "type": "minecraft:condition",
+                        "value": {
+                         "PublicBukkitValues": {
+                          "slimetinker:st_material_head": "ALUMINUM_BRASS"
+                         }
+                        }
+                       },
+                       "on_true": {
+                        "model": "slimetinker:tools/head/axe/brass",
+                        "type": "minecraft:model"
+                       },
+                       "predicate": "minecraft:custom_data",
+                       "property": "minecraft:component",
+                       "type": "minecraft:condition",
+                       "value": {
+                        "PublicBukkitValues": {
+                         "slimetinker:st_material_head": "BRASS"
+                        }
+                       }
+                      },
+                      "on_true": {
+                       "model": "slimetinker:tools/head/axe/billon",
+                       "type": "minecraft:model"
+                      },
+                      "predicate": "minecraft:custom_data",
+                      "property": "minecraft:component",
+                      "type": "minecraft:condition",
+                      "value": {
+                       "PublicBukkitValues": {
+                        "slimetinker:st_material_head": "BILLON"
+                       }
+                      }
+                     },
+                     "on_true": {
+                      "model": "slimetinker:tools/head/axe/solder",
+                      "type": "minecraft:model"
+                     },
+                     "predicate": "minecraft:custom_data",
+                     "property": "minecraft:component",
+                     "type": "minecraft:condition",
+                     "value": {
+                      "PublicBukkitValues": {
+                       "slimetinker:st_material_head": "SOLDER"
+                      }
+                     }
+                    },
+                    "on_true": {
+                     "model": "slimetinker:tools/head/axe/corinthian_bronze",
+                     "type": "minecraft:model"
+                    },
+                    "predicate": "minecraft:custom_data",
+                    "property": "minecraft:component",
+                    "type": "minecraft:condition",
+                    "value": {
+                     "PublicBukkitValues": {
+                      "slimetinker:st_material_head": "CORINTHIAN_BRONZE"
+                     }
+                    }
+                   },
+                   "on_true": {
+                    "model": "slimetinker:tools/head/axe/hardened_metal",
+                    "type": "minecraft:model"
+                   },
+                   "predicate": "minecraft:custom_data",
+                   "property": "minecraft:component",
+                   "type": "minecraft:condition",
+                   "value": {
+                    "PublicBukkitValues": {
+                     "slimetinker:st_material_head": "HARDENED_METAL"
+                    }
+                   }
+                  },
+                  "on_true": {
+                   "model": "slimetinker:tools/head/axe/aluminum_bronze",
+                   "type": "minecraft:model"
+                  },
+                  "predicate": "minecraft:custom_data",
+                  "property": "minecraft:component",
+                  "type": "minecraft:condition",
+                  "value": {
+                   "PublicBukkitValues": {
+                    "slimetinker:st_material_head": "ALUMINUM_BRONZE"
+                   }
+                  }
+                 },
+                 "on_true": {
+                  "model": "slimetinker:tools/head/axe/bronze",
+                  "type": "minecraft:model"
+                 },
+                 "predicate": "minecraft:custom_data",
+                 "property": "minecraft:component",
+                 "type": "minecraft:condition",
+                 "value": {
+                  "PublicBukkitValues": {
+                   "slimetinker:st_material_head": "BRONZE"
+                  }
+                 }
+                },
+                "on_true": {
+                 "model": "slimetinker:tools/head/axe/duralium",
+                 "type": "minecraft:model"
+                },
+                "predicate": "minecraft:custom_data",
+                "property": "minecraft:component",
+                "type": "minecraft:condition",
+                "value": {
+                 "PublicBukkitValues": {
+                  "slimetinker:st_material_head": "DURALIUM"
+                 }
+                }
+               },
+               "on_true": {
+                "model": "slimetinker:tools/head/axe/damascus_steel",
+                "type": "minecraft:model"
+               },
+               "predicate": "minecraft:custom_data",
+               "property": "minecraft:component",
+               "type": "minecraft:condition",
+               "value": {
+                "PublicBukkitValues": {
+                 "slimetinker:st_material_head": "DAMASCUS_STEEL"
+                }
+               }
+              },
+              "on_true": {
+               "model": "slimetinker:tools/head/axe/steel",
+               "type": "minecraft:model"
+              },
+              "predicate": "minecraft:custom_data",
+              "property": "minecraft:component",
+              "type": "minecraft:condition",
+              "value": {
+               "PublicBukkitValues": {
+                "slimetinker:st_material_head": "STEEL"
+               }
+              }
+             },
+             "on_true": {
+              "model": "slimetinker:tools/head/axe/magnesium",
+              "type": "minecraft:model"
+             },
+             "predicate": "minecraft:custom_data",
+             "property": "minecraft:component",
+             "type": "minecraft:condition",
+             "value": {
+              "PublicBukkitValues": {
+               "slimetinker:st_material_head": "MAGNESIUM"
+              }
+             }
+            },
+            "on_true": {
+             "model": "slimetinker:tools/head/axe/zinc",
+             "type": "minecraft:model"
+            },
+            "predicate": "minecraft:custom_data",
+            "property": "minecraft:component",
+            "type": "minecraft:condition",
+            "value": {
+             "PublicBukkitValues": {
+              "slimetinker:st_material_head": "ZINC"
+             }
+            }
+           },
+           "on_true": {
+            "model": "slimetinker:tools/head/axe/tin",
+            "type": "minecraft:model"
+           },
+           "predicate": "minecraft:custom_data",
+           "property": "minecraft:component",
+           "type": "minecraft:condition",
+           "value": {
+            "PublicBukkitValues": {
+             "slimetinker:st_material_head": "TIN"
+            }
+           }
+          },
+          "on_true": {
+           "model": "slimetinker:tools/head/axe/aluminum",
+           "type": "minecraft:model"
+          },
+          "predicate": "minecraft:custom_data",
+          "property": "minecraft:component",
+          "type": "minecraft:condition",
+          "value": {
+           "PublicBukkitValues": {
+            "slimetinker:st_material_head": "ALUMINUM"
+           }
+          }
+         },
+         "on_true": {
+          "model": "slimetinker:tools/head/axe/silver",
+          "type": "minecraft:model"
+         },
+         "predicate": "minecraft:custom_data",
+         "property": "minecraft:component",
+         "type": "minecraft:condition",
+         "value": {
+          "PublicBukkitValues": {
+           "slimetinker:st_material_head": "SILVER"
+          }
+         }
+        },
+        "on_true": {
+         "model": "slimetinker:tools/head/axe/lead",
+         "type": "minecraft:model"
+        },
+        "predicate": "minecraft:custom_data",
+        "property": "minecraft:component",
+        "type": "minecraft:condition",
+        "value": {
+         "PublicBukkitValues": {
+          "slimetinker:st_material_head": "LEAD"
+         }
+        }
+       },
+       "on_true": {
+        "model": "slimetinker:tools/head/axe/copper",
+        "type": "minecraft:model"
+       },
+       "predicate": "minecraft:custom_data",
+       "property": "minecraft:component",
+       "type": "minecraft:condition",
+       "value": {
+        "PublicBukkitValues": {
+         "slimetinker:st_material_head": "COPPER"
+        }
+       }
+      },
+      "on_true": {
+       "model": "slimetinker:tools/head/axe/gold",
+       "type": "minecraft:model"
+      },
+      "predicate": "minecraft:custom_data",
+      "property": "minecraft:component",
+      "type": "minecraft:condition",
+      "value": {
+       "PublicBukkitValues": {
+        "slimetinker:st_material_head": "GOLD"
+       }
+      }
+     },
+     "on_true": {
+      "model": "slimetinker:tools/head/axe/iron",
+      "type": "minecraft:model"
+     },
+     "predicate": "minecraft:custom_data",
+     "property": "minecraft:component",
+     "type": "minecraft:condition",
+     "value": {
+      "PublicBukkitValues": {
+       "slimetinker:st_material_head": "IRON"
+      }
+     }
+    },
+    {
+     "on_false": {
+      "on_false": {
+       "on_false": {
+        "on_false": {
+         "on_false": {
+          "on_false": {
+           "on_false": {
+            "on_false": {
+             "on_false": {
+              "type": "minecraft:empty"
+             },
+             "on_true": {
+              "model": "slimetinker:tools/bind/axe/weeping_vine",
+              "type": "minecraft:model"
+             },
+             "predicate": "minecraft:custom_data",
+             "property": "minecraft:component",
+             "type": "minecraft:condition",
+             "value": {
+              "PublicBukkitValues": {
+               "slimetinker:st_material_binder": "WEEPING_VINE"
+              }
+             }
+            },
+            "on_true": {
+             "model": "slimetinker:tools/bind/axe/warped_root",
+             "type": "minecraft:model"
+            },
+            "predicate": "minecraft:custom_data",
+            "property": "minecraft:component",
+            "type": "minecraft:condition",
+            "value": {
+             "PublicBukkitValues": {
+              "slimetinker:st_material_binder": "WARPED_ROOT"
+             }
+            }
+           },
+           "on_true": {
+            "model": "slimetinker:tools/bind/axe/vine",
+            "type": "minecraft:model"
+           },
+           "predicate": "minecraft:custom_data",
+           "property": "minecraft:component",
+           "type": "minecraft:condition",
+           "value": {
+            "PublicBukkitValues": {
+             "slimetinker:st_material_binder": "VINE"
+            }
+           }
+          },
+          "on_true": {
+           "model": "slimetinker:tools/bind/axe/twisted_vine",
+           "type": "minecraft:model"
+          },
+          "predicate": "minecraft:custom_data",
+          "property": "minecraft:component",
+          "type": "minecraft:condition",
+          "value": {
+           "PublicBukkitValues": {
+            "slimetinker:st_material_binder": "TWISTED_VINE"
+           }
+          }
+         },
+         "on_true": {
+          "model": "slimetinker:tools/bind/axe/string",
+          "type": "minecraft:model"
+         },
+         "predicate": "minecraft:custom_data",
+         "property": "minecraft:component",
+         "type": "minecraft:condition",
+         "value": {
+          "PublicBukkitValues": {
+           "slimetinker:st_material_binder": "STRING"
+          }
+         }
+        },
+        "on_true": {
+         "model": "slimetinker:tools/bind/axe/slime",
+         "type": "minecraft:model"
+        },
+        "predicate": "minecraft:custom_data",
+        "property": "minecraft:component",
+        "type": "minecraft:condition",
+        "value": {
+         "PublicBukkitValues": {
+          "slimetinker:st_material_binder": "SLIME"
+         }
+        }
+       },
+       "on_true": {
+        "model": "slimetinker:tools/bind/axe/silicon",
+        "type": "minecraft:model"
+       },
+       "predicate": "minecraft:custom_data",
+       "property": "minecraft:component",
+       "type": "minecraft:condition",
+       "value": {
+        "PublicBukkitValues": {
+         "slimetinker:st_material_binder": "SILICON"
+        }
+       }
+      },
+      "on_true": {
+       "model": "slimetinker:tools/bind/axe/leather",
+       "type": "minecraft:model"
+      },
+      "predicate": "minecraft:custom_data",
+      "property": "minecraft:component",
+      "type": "minecraft:condition",
+      "value": {
+       "PublicBukkitValues": {
+        "slimetinker:st_material_binder": "LEATHER"
+       }
+      }
+     },
+     "on_true": {
+      "model": "slimetinker:tools/bind/axe/crimson_root",
+      "type": "minecraft:model"
+     },
+     "predicate": "minecraft:custom_data",
+     "property": "minecraft:component",
+     "type": "minecraft:condition",
+     "value": {
+      "PublicBukkitValues": {
+       "slimetinker:st_material_binder": "CRIMSON_ROOT"
+      }
+     }
+    }
+   ],
+   "type": "minecraft:composite"
+  },
+  "bases": {
+   "diamond_axe": [
+    "slimetinker:tools/rod/axe/wood",
+    "slimetinker:tools/head/axe/diamond_head",
+    null
+   ],
+   "golden_axe": [
+    "slimetinker:tools/rod/axe/wood",
+    "slimetinker:tools/head/axe/golden_head",
+    null
+   ],
+   "iron_axe": [
+    "slimetinker:tools/rod/axe/wood",
+    "slimetinker:tools/head/axe/iron_head",
+    null
+   ],
+   "netherite_axe": [
+    "slimetinker:tools/rod/axe/netherite",
+    "slimetinker:tools/head/axe/netherite_head",
+    null
+   ],
+   "stone_axe": [
+    "slimetinker:tools/rod/axe/wood",
+    "slimetinker:tools/head/axe/stone_head",
+    null
+   ],
+   "wooden_axe": [
+    "slimetinker:tools/rod/axe/wood",
+    "slimetinker:tools/head/axe/wooden_head",
+    null
+   ]
+  }
+ },
+ "HOE": {
+  "model": {
+   "models": [
+    {
+     "on_false": {
+      "on_false": {
+       "on_false": {
+        "on_false": {
+         "on_false": {
+          "on_false": {
+           "on_false": {
+            "on_false": {
+             "on_false": {
+              "on_false": {
+               "on_false": {
+                "on_false": {
+                 "on_false": {
+                  "on_false": {
+                   "on_false": {
+                    "on_false": {
+                     "on_false": {
+                      "on_false": {
+                       "on_false": {
+                        "on_false": {
+                         "on_false": {
+                          "on_false": {
+                           "on_false": {
+                            "on_false": {
+                             "on_false": {
+                              "model": "@",
+                              "type": "minecraft:model"
+                             },
+                             "on_true": {
+                              "model": "slimetinker:tools/rod/hoe/smithium",
+                              "type": "minecraft:model"
+                             },
+                             "predicate": "minecraft:custom_data",
+                             "property": "minecraft:component",
+                             "type": "minecraft:condition",
+                             "value": {
+                              "PublicBukkitValues": {
+                               "slimetinker:st_material_rod": "SMITHIUM"
+                              }
+                             }
+                            },
+                            "on_true": {
+                             "model": "slimetinker:tools/rod/hoe/redstone_alloy",
+                             "type": "minecraft:model"
+                            },
+                            "predicate": "minecraft:custom_data",
+                            "property": "minecraft:component",
+                            "type": "minecraft:condition",
+                            "value": {
+                             "PublicBukkitValues": {
+                              "slimetinker:st_material_rod": "REDSTONE_ALLOY"
+                             }
+                            }
+                           },
+                           "on_true": {
+                            "model": "slimetinker:tools/rod/hoe/reinforced_alloy",
+                            "type": "minecraft:model"
+                           },
+                           "predicate": "minecraft:custom_data",
+                           "property": "minecraft:component",
+                           "type": "minecraft:condition",
+                           "value": {
+                            "PublicBukkitValues": {
+                             "slimetinker:st_material_rod": "REINFORCED_ALLOY"
+                            }
+                           }
+                          },
+                          "on_true": {
+                           "model": "slimetinker:tools/rod/hoe/cobalt",
+                           "type": "minecraft:model"
+                          },
+                          "predicate": "minecraft:custom_data",
+                          "property": "minecraft:component",
+                          "type": "minecraft:condition",
+                          "value": {
+                           "PublicBukkitValues": {
+                            "slimetinker:st_material_rod": "COBALT"
+                           }
+                          }
+                         },
+                         "on_true": {
+                          "model": "slimetinker:tools/rod/hoe/nickel",
+                          "type": "minecraft:model"
+                         },
+                         "predicate": "minecraft:custom_data",
+                         "property": "minecraft:component",
+                         "type": "minecraft:condition",
+                         "value": {
+                          "PublicBukkitValues": {
+                           "slimetinker:st_material_rod": "NICKEL"
+                          }
+                         }
+                        },
+                        "on_true": {
+                         "model": "slimetinker:tools/rod/hoe/aluminum_brass",
+                         "type": "minecraft:model"
+                        },
+                        "predicate": "minecraft:custom_data",
+                        "property": "minecraft:component",
+                        "type": "minecraft:condition",
+                        "value": {
+                         "PublicBukkitValues": {
+                          "slimetinker:st_material_rod": "ALUMINUM_BRASS"
+                         }
+                        }
+                       },
+                       "on_true": {
+                        "model": "slimetinker:tools/rod/hoe/brass",
+                        "type": "minecraft:model"
+                       },
+                       "predicate": "minecraft:custom_data",
+                       "property": "minecraft:component",
+                       "type": "minecraft:condition",
+                       "value": {
+                        "PublicBukkitValues": {
+                         "slimetinker:st_material_rod": "BRASS"
+                        }
+                       }
+                      },
+                      "on_true": {
+                       "model": "slimetinker:tools/rod/hoe/billon",
+                       "type": "minecraft:model"
+                      },
+                      "predicate": "minecraft:custom_data",
+                      "property": "minecraft:component",
+                      "type": "minecraft:condition",
+                      "value": {
+                       "PublicBukkitValues": {
+                        "slimetinker:st_material_rod": "BILLON"
+                       }
+                      }
+                     },
+                     "on_true": {
+                      "model": "slimetinker:tools/rod/hoe/solder",
+                      "type": "minecraft:model"
+                     },
+                     "predicate": "minecraft:custom_data",
+                     "property": "minecraft:component",
+                     "type": "minecraft:condition",
+                     "value": {
+                      "PublicBukkitValues": {
+                       "slimetinker:st_material_rod": "SOLDER"
+                      }
+                     }
+                    },
+                    "on_true": {
+                     "model": "slimetinker:tools/rod/hoe/corinthian_bronze",
+                     "type": "minecraft:model"
+                    },
+                    "predicate": "minecraft:custom_data",
+                    "property": "minecraft:component",
+                    "type": "minecraft:condition",
+                    "value": {
+                     "PublicBukkitValues": {
+                      "slimetinker:st_material_rod": "CORINTHIAN_BRONZE"
+                     }
+                    }
+                   },
+                   "on_true": {
+                    "model": "slimetinker:tools/rod/hoe/hardened_metal",
+                    "type": "minecraft:model"
+                   },
+                   "predicate": "minecraft:custom_data",
+                   "property": "minecraft:component",
+                   "type": "minecraft:condition",
+                   "value": {
+                    "PublicBukkitValues": {
+                     "slimetinker:st_material_rod": "HARDENED_METAL"
+                    }
+                   }
+                  },
+                  "on_true": {
+                   "model": "slimetinker:tools/rod/hoe/aluminum_bronze",
+                   "type": "minecraft:model"
+                  },
+                  "predicate": "minecraft:custom_data",
+                  "property": "minecraft:component",
+                  "type": "minecraft:condition",
+                  "value": {
+                   "PublicBukkitValues": {
+                    "slimetinker:st_material_rod": "ALUMINUM_BRONZE"
+                   }
+                  }
+                 },
+                 "on_true": {
+                  "model": "slimetinker:tools/rod/hoe/bronze",
+                  "type": "minecraft:model"
+                 },
+                 "predicate": "minecraft:custom_data",
+                 "property": "minecraft:component",
+                 "type": "minecraft:condition",
+                 "value": {
+                  "PublicBukkitValues": {
+                   "slimetinker:st_material_rod": "BRONZE"
+                  }
+                 }
+                },
+                "on_true": {
+                 "model": "slimetinker:tools/rod/hoe/duralium",
+                 "type": "minecraft:model"
+                },
+                "predicate": "minecraft:custom_data",
+                "property": "minecraft:component",
+                "type": "minecraft:condition",
+                "value": {
+                 "PublicBukkitValues": {
+                  "slimetinker:st_material_rod": "DURALIUM"
+                 }
+                }
+               },
+               "on_true": {
+                "model": "slimetinker:tools/rod/hoe/damascus_steel",
+                "type": "minecraft:model"
+               },
+               "predicate": "minecraft:custom_data",
+               "property": "minecraft:component",
+               "type": "minecraft:condition",
+               "value": {
+                "PublicBukkitValues": {
+                 "slimetinker:st_material_rod": "DAMASCUS_STEEL"
+                }
+               }
+              },
+              "on_true": {
+               "model": "slimetinker:tools/rod/hoe/steel",
+               "type": "minecraft:model"
+              },
+              "predicate": "minecraft:custom_data",
+              "property": "minecraft:component",
+              "type": "minecraft:condition",
+              "value": {
+               "PublicBukkitValues": {
+                "slimetinker:st_material_rod": "STEEL"
+               }
+              }
+             },
+             "on_true": {
+              "model": "slimetinker:tools/rod/hoe/magnesium",
+              "type": "minecraft:model"
+             },
+             "predicate": "minecraft:custom_data",
+             "property": "minecraft:component",
+             "type": "minecraft:condition",
+             "value": {
+              "PublicBukkitValues": {
+               "slimetinker:st_material_rod": "MAGNESIUM"
+              }
+             }
+            },
+            "on_true": {
+             "model": "slimetinker:tools/rod/hoe/zinc",
+             "type": "minecraft:model"
+            },
+            "predicate": "minecraft:custom_data",
+            "property": "minecraft:component",
+            "type": "minecraft:condition",
+            "value": {
+             "PublicBukkitValues": {
+              "slimetinker:st_material_rod": "ZINC"
+             }
+            }
+           },
+           "on_true": {
+            "model": "slimetinker:tools/rod/hoe/tin",
+            "type": "minecraft:model"
+           },
+           "predicate": "minecraft:custom_data",
+           "property": "minecraft:component",
+           "type": "minecraft:condition",
+           "value": {
+            "PublicBukkitValues": {
+             "slimetinker:st_material_rod": "TIN"
+            }
+           }
+          },
+          "on_true": {
+           "model": "slimetinker:tools/rod/hoe/aluminum",
+           "type": "minecraft:model"
+          },
+          "predicate": "minecraft:custom_data",
+          "property": "minecraft:component",
+          "type": "minecraft:condition",
+          "value": {
+           "PublicBukkitValues": {
+            "slimetinker:st_material_rod": "ALUMINUM"
+           }
+          }
+         },
+         "on_true": {
+          "model": "slimetinker:tools/rod/hoe/silver",
+          "type": "minecraft:model"
+         },
+         "predicate": "minecraft:custom_data",
+         "property": "minecraft:component",
+         "type": "minecraft:condition",
+         "value": {
+          "PublicBukkitValues": {
+           "slimetinker:st_material_rod": "SILVER"
+          }
+         }
+        },
+        "on_true": {
+         "model": "slimetinker:tools/rod/hoe/lead",
+         "type": "minecraft:model"
+        },
+        "predicate": "minecraft:custom_data",
+        "property": "minecraft:component",
+        "type": "minecraft:condition",
+        "value": {
+         "PublicBukkitValues": {
+          "slimetinker:st_material_rod": "LEAD"
+         }
+        }
+       },
+       "on_true": {
+        "model": "slimetinker:tools/rod/hoe/copper",
+        "type": "minecraft:model"
+       },
+       "predicate": "minecraft:custom_data",
+       "property": "minecraft:component",
+       "type": "minecraft:condition",
+       "value": {
+        "PublicBukkitValues": {
+         "slimetinker:st_material_rod": "COPPER"
+        }
+       }
+      },
+      "on_true": {
+       "model": "slimetinker:tools/rod/hoe/gold",
+       "type": "minecraft:model"
+      },
+      "predicate": "minecraft:custom_data",
+      "property": "minecraft:component",
+      "type": "minecraft:condition",
+      "value": {
+       "PublicBukkitValues": {
+        "slimetinker:st_material_rod": "GOLD"
+       }
+      }
+     },
+     "on_true": {
+      "model": "slimetinker:tools/rod/hoe/iron",
+      "type": "minecraft:model"
+     },
+     "predicate": "minecraft:custom_data",
+     "property": "minecraft:component",
+     "type": "minecraft:condition",
+     "value": {
+      "PublicBukkitValues": {
+       "slimetinker:st_material_rod": "IRON"
+      }
+     }
+    },
+    {
+     "on_false": {
+      "on_false": {
+       "on_false": {
+        "on_false": {
+         "on_false": {
+          "on_false": {
+           "on_false": {
+            "on_false": {
+             "on_false": {
+              "on_false": {
+               "on_false": {
+                "on_false": {
+                 "on_false": {
+                  "on_false": {
+                   "on_false": {
+                    "on_false": {
+                     "on_false": {
+                      "on_false": {
+                       "on_false": {
+                        "on_false": {
+                         "on_false": {
+                          "on_false": {
+                           "on_false": {
+                            "on_false": {
+                             "on_false": {
+                              "on_false": {
+                               "on_false": {
+                                "model": "@",
+                                "type": "minecraft:model"
+                               },
+                               "on_true": {
+                                "model": "slimetinker:tools/head/hoe/smithium",
+                                "type": "minecraft:model"
+                               },
+                               "predicate": "minecraft:custom_data",
+                               "property": "minecraft:component",
+                               "type": "minecraft:condition",
+                               "value": {
+                                "PublicBukkitValues": {
+                                 "slimetinker:st_material_head": "SMITHIUM"
+                                }
+                               }
+                              },
+                              "on_true": {
+                               "model": "slimetinker:tools/head/hoe/niceinium",
+                               "type": "minecraft:model"
+                              },
+                              "predicate": "minecraft:custom_data",
+                              "property": "minecraft:component",
+                              "type": "minecraft:condition",
+                              "value": {
+                               "PublicBukkitValues": {
+                                "slimetinker:st_material_head": "NICEINIUM"
+                               }
+                              }
+                             },
+                             "on_true": {
+                              "model": "slimetinker:tools/head/hoe/boomerite",
+                              "type": "minecraft:model"
+                             },
+                             "predicate": "minecraft:custom_data",
+                             "property": "minecraft:component",
+                             "type": "minecraft:condition",
+                             "value": {
+                              "PublicBukkitValues": {
+                               "slimetinker:st_material_head": "BOOMERITE"
+                              }
+                             }
+                            },
+                            "on_true": {
+                             "model": "slimetinker:tools/head/hoe/ferrosilicon",
+                             "type": "minecraft:model"
+                            },
+                            "predicate": "minecraft:custom_data",
+                            "property": "minecraft:component",
+                            "type": "minecraft:condition",
+                            "value": {
+                             "PublicBukkitValues": {
+                              "slimetinker:st_material_head": "FERROSILICON"
+                             }
+                            }
+                           },
+                           "on_true": {
+                            "model": "slimetinker:tools/head/hoe/reinforced_alloy",
+                            "type": "minecraft:model"
+                           },
+                           "predicate": "minecraft:custom_data",
+                           "property": "minecraft:component",
+                           "type": "minecraft:condition",
+                           "value": {
+                            "PublicBukkitValues": {
+                             "slimetinker:st_material_head": "REINFORCED_ALLOY"
+                            }
+                           }
+                          },
+                          "on_true": {
+                           "model": "slimetinker:tools/head/hoe/cobalt",
+                           "type": "minecraft:model"
+                          },
+                          "predicate": "minecraft:custom_data",
+                          "property": "minecraft:component",
+                          "type": "minecraft:condition",
+                          "value": {
+                           "PublicBukkitValues": {
+                            "slimetinker:st_material_head": "COBALT"
+                           }
+                          }
+                         },
+                         "on_true": {
+                          "model": "slimetinker:tools/head/hoe/nickel",
+                          "type": "minecraft:model"
+                         },
+                         "predicate": "minecraft:custom_data",
+                         "property": "minecraft:component",
+                         "type": "minecraft:condition",
+                         "value": {
+                          "PublicBukkitValues": {
+                           "slimetinker:st_material_head": "NICKEL"
+                          }
+                         }
+                        },
+                        "on_true": {
+                         "model": "slimetinker:tools/head/hoe/aluminum_brass",
+                         "type": "minecraft:model"
+                        },
+                        "predicate": "minecraft:custom_data",
+                        "property": "minecraft:component",
+                        "type": "minecraft:condition",
+                        "value": {
+                         "PublicBukkitValues": {
+                          "slimetinker:st_material_head": "ALUMINUM_BRASS"
+                         }
+                        }
+                       },
+                       "on_true": {
+                        "model": "slimetinker:tools/head/hoe/brass",
+                        "type": "minecraft:model"
+                       },
+                       "predicate": "minecraft:custom_data",
+                       "property": "minecraft:component",
+                       "type": "minecraft:condition",
+                       "value": {
+                        "PublicBukkitValues": {
+                         "slimetinker:st_material_head": "BRASS"
+                        }
+                       }
+                      },
+                      "on_true": {
+                       "model": "slimetinker:tools/head/hoe/billon",
+                       "type": "minecraft:model"
+                      },
+                      "predicate": "minecraft:custom_data",
+                      "property": "minecraft:component",
+                      "type": "minecraft:condition",
+                      "value": {
+                       "PublicBukkitValues": {
+                        "slimetinker:st_material_head": "BILLON"
+                       }
+                      }
+                     },
+                     "on_true": {
+                      "model": "slimetinker:tools/head/hoe/solder",
+                      "type": "minecraft:model"
+                     },
+                     "predicate": "minecraft:custom_data",
+                     "property": "minecraft:component",
+                     "type": "minecraft:condition",
+                     "value": {
+                      "PublicBukkitValues": {
+                       "slimetinker:st_material_head": "SOLDER"
+                      }
+                     }
+                    },
+                    "on_true": {
+                     "model": "slimetinker:tools/head/hoe/corinthian_bronze",
+                     "type": "minecraft:model"
+                    },
+                    "predicate": "minecraft:custom_data",
+                    "property": "minecraft:component",
+                    "type": "minecraft:condition",
+                    "value": {
+                     "PublicBukkitValues": {
+                      "slimetinker:st_material_head": "CORINTHIAN_BRONZE"
+                     }
+                    }
+                   },
+                   "on_true": {
+                    "model": "slimetinker:tools/head/hoe/hardened_metal",
+                    "type": "minecraft:model"
+                   },
+                   "predicate": "minecraft:custom_data",
+                   "property": "minecraft:component",
+                   "type": "minecraft:condition",
+                   "value": {
+                    "PublicBukkitValues": {
+                     "slimetinker:st_material_head": "HARDENED_METAL"
+                    }
+                   }
+                  },
+                  "on_true": {
+                   "model": "slimetinker:tools/head/hoe/aluminum_bronze",
+                   "type": "minecraft:model"
+                  },
+                  "predicate": "minecraft:custom_data",
+                  "property": "minecraft:component",
+                  "type": "minecraft:condition",
+                  "value": {
+                   "PublicBukkitValues": {
+                    "slimetinker:st_material_head": "ALUMINUM_BRONZE"
+                   }
+                  }
+                 },
+                 "on_true": {
+                  "model": "slimetinker:tools/head/hoe/bronze",
+                  "type": "minecraft:model"
+                 },
+                 "predicate": "minecraft:custom_data",
+                 "property": "minecraft:component",
+                 "type": "minecraft:condition",
+                 "value": {
+                  "PublicBukkitValues": {
+                   "slimetinker:st_material_head": "BRONZE"
+                  }
+                 }
+                },
+                "on_true": {
+                 "model": "slimetinker:tools/head/hoe/duralium",
+                 "type": "minecraft:model"
+                },
+                "predicate": "minecraft:custom_data",
+                "property": "minecraft:component",
+                "type": "minecraft:condition",
+                "value": {
+                 "PublicBukkitValues": {
+                  "slimetinker:st_material_head": "DURALIUM"
+                 }
+                }
+               },
+               "on_true": {
+                "model": "slimetinker:tools/head/hoe/damascus_steel",
+                "type": "minecraft:model"
+               },
+               "predicate": "minecraft:custom_data",
+               "property": "minecraft:component",
+               "type": "minecraft:condition",
+               "value": {
+                "PublicBukkitValues": {
+                 "slimetinker:st_material_head": "DAMASCUS_STEEL"
+                }
+               }
+              },
+              "on_true": {
+               "model": "slimetinker:tools/head/hoe/steel",
+               "type": "minecraft:model"
+              },
+              "predicate": "minecraft:custom_data",
+              "property": "minecraft:component",
+              "type": "minecraft:condition",
+              "value": {
+               "PublicBukkitValues": {
+                "slimetinker:st_material_head": "STEEL"
+               }
+              }
+             },
+             "on_true": {
+              "model": "slimetinker:tools/head/hoe/magnesium",
+              "type": "minecraft:model"
+             },
+             "predicate": "minecraft:custom_data",
+             "property": "minecraft:component",
+             "type": "minecraft:condition",
+             "value": {
+              "PublicBukkitValues": {
+               "slimetinker:st_material_head": "MAGNESIUM"
+              }
+             }
+            },
+            "on_true": {
+             "model": "slimetinker:tools/head/hoe/zinc",
+             "type": "minecraft:model"
+            },
+            "predicate": "minecraft:custom_data",
+            "property": "minecraft:component",
+            "type": "minecraft:condition",
+            "value": {
+             "PublicBukkitValues": {
+              "slimetinker:st_material_head": "ZINC"
+             }
+            }
+           },
+           "on_true": {
+            "model": "slimetinker:tools/head/hoe/tin",
+            "type": "minecraft:model"
+           },
+           "predicate": "minecraft:custom_data",
+           "property": "minecraft:component",
+           "type": "minecraft:condition",
+           "value": {
+            "PublicBukkitValues": {
+             "slimetinker:st_material_head": "TIN"
+            }
+           }
+          },
+          "on_true": {
+           "model": "slimetinker:tools/head/hoe/aluminum",
+           "type": "minecraft:model"
+          },
+          "predicate": "minecraft:custom_data",
+          "property": "minecraft:component",
+          "type": "minecraft:condition",
+          "value": {
+           "PublicBukkitValues": {
+            "slimetinker:st_material_head": "ALUMINUM"
+           }
+          }
+         },
+         "on_true": {
+          "model": "slimetinker:tools/head/hoe/silver",
+          "type": "minecraft:model"
+         },
+         "predicate": "minecraft:custom_data",
+         "property": "minecraft:component",
+         "type": "minecraft:condition",
+         "value": {
+          "PublicBukkitValues": {
+           "slimetinker:st_material_head": "SILVER"
+          }
+         }
+        },
+        "on_true": {
+         "model": "slimetinker:tools/head/hoe/lead",
+         "type": "minecraft:model"
+        },
+        "predicate": "minecraft:custom_data",
+        "property": "minecraft:component",
+        "type": "minecraft:condition",
+        "value": {
+         "PublicBukkitValues": {
+          "slimetinker:st_material_head": "LEAD"
+         }
+        }
+       },
+       "on_true": {
+        "model": "slimetinker:tools/head/hoe/copper",
+        "type": "minecraft:model"
+       },
+       "predicate": "minecraft:custom_data",
+       "property": "minecraft:component",
+       "type": "minecraft:condition",
+       "value": {
+        "PublicBukkitValues": {
+         "slimetinker:st_material_head": "COPPER"
+        }
+       }
+      },
+      "on_true": {
+       "model": "slimetinker:tools/head/hoe/gold",
+       "type": "minecraft:model"
+      },
+      "predicate": "minecraft:custom_data",
+      "property": "minecraft:component",
+      "type": "minecraft:condition",
+      "value": {
+       "PublicBukkitValues": {
+        "slimetinker:st_material_head": "GOLD"
+       }
+      }
+     },
+     "on_true": {
+      "model": "slimetinker:tools/head/hoe/iron",
+      "type": "minecraft:model"
+     },
+     "predicate": "minecraft:custom_data",
+     "property": "minecraft:component",
+     "type": "minecraft:condition",
+     "value": {
+      "PublicBukkitValues": {
+       "slimetinker:st_material_head": "IRON"
+      }
+     }
+    },
+    {
+     "on_false": {
+      "on_false": {
+       "on_false": {
+        "on_false": {
+         "on_false": {
+          "on_false": {
+           "on_false": {
+            "on_false": {
+             "on_false": {
+              "type": "minecraft:empty"
+             },
+             "on_true": {
+              "model": "slimetinker:tools/bind/hoe/weeping_vine",
+              "type": "minecraft:model"
+             },
+             "predicate": "minecraft:custom_data",
+             "property": "minecraft:component",
+             "type": "minecraft:condition",
+             "value": {
+              "PublicBukkitValues": {
+               "slimetinker:st_material_binder": "WEEPING_VINE"
+              }
+             }
+            },
+            "on_true": {
+             "model": "slimetinker:tools/bind/hoe/warped_root",
+             "type": "minecraft:model"
+            },
+            "predicate": "minecraft:custom_data",
+            "property": "minecraft:component",
+            "type": "minecraft:condition",
+            "value": {
+             "PublicBukkitValues": {
+              "slimetinker:st_material_binder": "WARPED_ROOT"
+             }
+            }
+           },
+           "on_true": {
+            "model": "slimetinker:tools/bind/hoe/vine",
+            "type": "minecraft:model"
+           },
+           "predicate": "minecraft:custom_data",
+           "property": "minecraft:component",
+           "type": "minecraft:condition",
+           "value": {
+            "PublicBukkitValues": {
+             "slimetinker:st_material_binder": "VINE"
+            }
+           }
+          },
+          "on_true": {
+           "model": "slimetinker:tools/bind/hoe/twisted_vine",
+           "type": "minecraft:model"
+          },
+          "predicate": "minecraft:custom_data",
+          "property": "minecraft:component",
+          "type": "minecraft:condition",
+          "value": {
+           "PublicBukkitValues": {
+            "slimetinker:st_material_binder": "TWISTED_VINE"
+           }
+          }
+         },
+         "on_true": {
+          "model": "slimetinker:tools/bind/hoe/string",
+          "type": "minecraft:model"
+         },
+         "predicate": "minecraft:custom_data",
+         "property": "minecraft:component",
+         "type": "minecraft:condition",
+         "value": {
+          "PublicBukkitValues": {
+           "slimetinker:st_material_binder": "STRING"
+          }
+         }
+        },
+        "on_true": {
+         "model": "slimetinker:tools/bind/hoe/slime",
+         "type": "minecraft:model"
+        },
+        "predicate": "minecraft:custom_data",
+        "property": "minecraft:component",
+        "type": "minecraft:condition",
+        "value": {
+         "PublicBukkitValues": {
+          "slimetinker:st_material_binder": "SLIME"
+         }
+        }
+       },
+       "on_true": {
+        "model": "slimetinker:tools/bind/hoe/silicon",
+        "type": "minecraft:model"
+       },
+       "predicate": "minecraft:custom_data",
+       "property": "minecraft:component",
+       "type": "minecraft:condition",
+       "value": {
+        "PublicBukkitValues": {
+         "slimetinker:st_material_binder": "SILICON"
+        }
+       }
+      },
+      "on_true": {
+       "model": "slimetinker:tools/bind/hoe/leather",
+       "type": "minecraft:model"
+      },
+      "predicate": "minecraft:custom_data",
+      "property": "minecraft:component",
+      "type": "minecraft:condition",
+      "value": {
+       "PublicBukkitValues": {
+        "slimetinker:st_material_binder": "LEATHER"
+       }
+      }
+     },
+     "on_true": {
+      "model": "slimetinker:tools/bind/hoe/crimson_root",
+      "type": "minecraft:model"
+     },
+     "predicate": "minecraft:custom_data",
+     "property": "minecraft:component",
+     "type": "minecraft:condition",
+     "value": {
+      "PublicBukkitValues": {
+       "slimetinker:st_material_binder": "CRIMSON_ROOT"
+      }
+     }
+    }
+   ],
+   "type": "minecraft:composite"
+  },
+  "bases": {
+   "diamond_hoe": [
+    "slimetinker:tools/rod/hoe/wood",
+    "slimetinker:tools/head/hoe/diamond_head",
+    null
+   ],
+   "golden_hoe": [
+    "slimetinker:tools/rod/hoe/wood",
+    "slimetinker:tools/head/hoe/golden_head",
+    null
+   ],
+   "iron_hoe": [
+    "slimetinker:tools/rod/hoe/wood",
+    "slimetinker:tools/head/hoe/iron_head",
+    null
+   ],
+   "netherite_hoe": [
+    "slimetinker:tools/rod/hoe/netherite",
+    "slimetinker:tools/head/hoe/netherite_head",
+    null
+   ],
+   "stone_hoe": [
+    "slimetinker:tools/rod/hoe/wood",
+    "slimetinker:tools/head/hoe/stone_head",
+    null
+   ],
+   "wooden_hoe": [
+    "slimetinker:tools/rod/hoe/wood",
+    "slimetinker:tools/head/hoe/wooden_head",
+    null
+   ]
+  }
+ },
+ "PICK": {
+  "model": {
+   "models": [
+    {
+     "on_false": {
+      "on_false": {
+       "on_false": {
+        "on_false": {
+         "on_false": {
+          "on_false": {
+           "on_false": {
+            "on_false": {
+             "on_false": {
+              "on_false": {
+               "on_false": {
+                "on_false": {
+                 "on_false": {
+                  "on_false": {
+                   "on_false": {
+                    "on_false": {
+                     "on_false": {
+                      "on_false": {
+                       "on_false": {
+                        "on_false": {
+                         "on_false": {
+                          "on_false": {
+                           "on_false": {
+                            "on_false": {
+                             "on_false": {
+                              "model": "@",
+                              "type": "minecraft:model"
+                             },
+                             "on_true": {
+                              "model": "slimetinker:tools/rod/pick/smithium",
+                              "type": "minecraft:model"
+                             },
+                             "predicate": "minecraft:custom_data",
+                             "property": "minecraft:component",
+                             "type": "minecraft:condition",
+                             "value": {
+                              "PublicBukkitValues": {
+                               "slimetinker:st_material_rod": "SMITHIUM"
+                              }
+                             }
+                            },
+                            "on_true": {
+                             "model": "slimetinker:tools/rod/pick/redstone_alloy",
+                             "type": "minecraft:model"
+                            },
+                            "predicate": "minecraft:custom_data",
+                            "property": "minecraft:component",
+                            "type": "minecraft:condition",
+                            "value": {
+                             "PublicBukkitValues": {
+                              "slimetinker:st_material_rod": "REDSTONE_ALLOY"
+                             }
+                            }
+                           },
+                           "on_true": {
+                            "model": "slimetinker:tools/rod/pick/reinforced_alloy",
+                            "type": "minecraft:model"
+                           },
+                           "predicate": "minecraft:custom_data",
+                           "property": "minecraft:component",
+                           "type": "minecraft:condition",
+                           "value": {
+                            "PublicBukkitValues": {
+                             "slimetinker:st_material_rod": "REINFORCED_ALLOY"
+                            }
+                           }
+                          },
+                          "on_true": {
+                           "model": "slimetinker:tools/rod/pick/cobalt",
+                           "type": "minecraft:model"
+                          },
+                          "predicate": "minecraft:custom_data",
+                          "property": "minecraft:component",
+                          "type": "minecraft:condition",
+                          "value": {
+                           "PublicBukkitValues": {
+                            "slimetinker:st_material_rod": "COBALT"
+                           }
+                          }
+                         },
+                         "on_true": {
+                          "model": "slimetinker:tools/rod/pick/nickel",
+                          "type": "minecraft:model"
+                         },
+                         "predicate": "minecraft:custom_data",
+                         "property": "minecraft:component",
+                         "type": "minecraft:condition",
+                         "value": {
+                          "PublicBukkitValues": {
+                           "slimetinker:st_material_rod": "NICKEL"
+                          }
+                         }
+                        },
+                        "on_true": {
+                         "model": "slimetinker:tools/rod/pick/aluminum_brass",
+                         "type": "minecraft:model"
+                        },
+                        "predicate": "minecraft:custom_data",
+                        "property": "minecraft:component",
+                        "type": "minecraft:condition",
+                        "value": {
+                         "PublicBukkitValues": {
+                          "slimetinker:st_material_rod": "ALUMINUM_BRASS"
+                         }
+                        }
+                       },
+                       "on_true": {
+                        "model": "slimetinker:tools/rod/pick/brass",
+                        "type": "minecraft:model"
+                       },
+                       "predicate": "minecraft:custom_data",
+                       "property": "minecraft:component",
+                       "type": "minecraft:condition",
+                       "value": {
+                        "PublicBukkitValues": {
+                         "slimetinker:st_material_rod": "BRASS"
+                        }
+                       }
+                      },
+                      "on_true": {
+                       "model": "slimetinker:tools/rod/pick/billon",
+                       "type": "minecraft:model"
+                      },
+                      "predicate": "minecraft:custom_data",
+                      "property": "minecraft:component",
+                      "type": "minecraft:condition",
+                      "value": {
+                       "PublicBukkitValues": {
+                        "slimetinker:st_material_rod": "BILLON"
+                       }
+                      }
+                     },
+                     "on_true": {
+                      "model": "slimetinker:tools/rod/pick/solder",
+                      "type": "minecraft:model"
+                     },
+                     "predicate": "minecraft:custom_data",
+                     "property": "minecraft:component",
+                     "type": "minecraft:condition",
+                     "value": {
+                      "PublicBukkitValues": {
+                       "slimetinker:st_material_rod": "SOLDER"
+                      }
+                     }
+                    },
+                    "on_true": {
+                     "model": "slimetinker:tools/rod/pick/corinthian_bronze",
+                     "type": "minecraft:model"
+                    },
+                    "predicate": "minecraft:custom_data",
+                    "property": "minecraft:component",
+                    "type": "minecraft:condition",
+                    "value": {
+                     "PublicBukkitValues": {
+                      "slimetinker:st_material_rod": "CORINTHIAN_BRONZE"
+                     }
+                    }
+                   },
+                   "on_true": {
+                    "model": "slimetinker:tools/rod/pick/hardened_metal",
+                    "type": "minecraft:model"
+                   },
+                   "predicate": "minecraft:custom_data",
+                   "property": "minecraft:component",
+                   "type": "minecraft:condition",
+                   "value": {
+                    "PublicBukkitValues": {
+                     "slimetinker:st_material_rod": "HARDENED_METAL"
+                    }
+                   }
+                  },
+                  "on_true": {
+                   "model": "slimetinker:tools/rod/pick/aluminum_bronze",
+                   "type": "minecraft:model"
+                  },
+                  "predicate": "minecraft:custom_data",
+                  "property": "minecraft:component",
+                  "type": "minecraft:condition",
+                  "value": {
+                   "PublicBukkitValues": {
+                    "slimetinker:st_material_rod": "ALUMINUM_BRONZE"
+                   }
+                  }
+                 },
+                 "on_true": {
+                  "model": "slimetinker:tools/rod/pick/bronze",
+                  "type": "minecraft:model"
+                 },
+                 "predicate": "minecraft:custom_data",
+                 "property": "minecraft:component",
+                 "type": "minecraft:condition",
+                 "value": {
+                  "PublicBukkitValues": {
+                   "slimetinker:st_material_rod": "BRONZE"
+                  }
+                 }
+                },
+                "on_true": {
+                 "model": "slimetinker:tools/rod/pick/duralium",
+                 "type": "minecraft:model"
+                },
+                "predicate": "minecraft:custom_data",
+                "property": "minecraft:component",
+                "type": "minecraft:condition",
+                "value": {
+                 "PublicBukkitValues": {
+                  "slimetinker:st_material_rod": "DURALIUM"
+                 }
+                }
+               },
+               "on_true": {
+                "model": "slimetinker:tools/rod/pick/damascus_steel",
+                "type": "minecraft:model"
+               },
+               "predicate": "minecraft:custom_data",
+               "property": "minecraft:component",
+               "type": "minecraft:condition",
+               "value": {
+                "PublicBukkitValues": {
+                 "slimetinker:st_material_rod": "DAMASCUS_STEEL"
+                }
+               }
+              },
+              "on_true": {
+               "model": "slimetinker:tools/rod/pick/steel",
+               "type": "minecraft:model"
+              },
+              "predicate": "minecraft:custom_data",
+              "property": "minecraft:component",
+              "type": "minecraft:condition",
+              "value": {
+               "PublicBukkitValues": {
+                "slimetinker:st_material_rod": "STEEL"
+               }
+              }
+             },
+             "on_true": {
+              "model": "slimetinker:tools/rod/pick/magnesium",
+              "type": "minecraft:model"
+             },
+             "predicate": "minecraft:custom_data",
+             "property": "minecraft:component",
+             "type": "minecraft:condition",
+             "value": {
+              "PublicBukkitValues": {
+               "slimetinker:st_material_rod": "MAGNESIUM"
+              }
+             }
+            },
+            "on_true": {
+             "model": "slimetinker:tools/rod/pick/zinc",
+             "type": "minecraft:model"
+            },
+            "predicate": "minecraft:custom_data",
+            "property": "minecraft:component",
+            "type": "minecraft:condition",
+            "value": {
+             "PublicBukkitValues": {
+              "slimetinker:st_material_rod": "ZINC"
+             }
+            }
+           },
+           "on_true": {
+            "model": "slimetinker:tools/rod/pick/tin",
+            "type": "minecraft:model"
+           },
+           "predicate": "minecraft:custom_data",
+           "property": "minecraft:component",
+           "type": "minecraft:condition",
+           "value": {
+            "PublicBukkitValues": {
+             "slimetinker:st_material_rod": "TIN"
+            }
+           }
+          },
+          "on_true": {
+           "model": "slimetinker:tools/rod/pick/aluminum",
+           "type": "minecraft:model"
+          },
+          "predicate": "minecraft:custom_data",
+          "property": "minecraft:component",
+          "type": "minecraft:condition",
+          "value": {
+           "PublicBukkitValues": {
+            "slimetinker:st_material_rod": "ALUMINUM"
+           }
+          }
+         },
+         "on_true": {
+          "model": "slimetinker:tools/rod/pick/silver",
+          "type": "minecraft:model"
+         },
+         "predicate": "minecraft:custom_data",
+         "property": "minecraft:component",
+         "type": "minecraft:condition",
+         "value": {
+          "PublicBukkitValues": {
+           "slimetinker:st_material_rod": "SILVER"
+          }
+         }
+        },
+        "on_true": {
+         "model": "slimetinker:tools/rod/pick/lead",
+         "type": "minecraft:model"
+        },
+        "predicate": "minecraft:custom_data",
+        "property": "minecraft:component",
+        "type": "minecraft:condition",
+        "value": {
+         "PublicBukkitValues": {
+          "slimetinker:st_material_rod": "LEAD"
+         }
+        }
+       },
+       "on_true": {
+        "model": "slimetinker:tools/rod/pick/copper",
+        "type": "minecraft:model"
+       },
+       "predicate": "minecraft:custom_data",
+       "property": "minecraft:component",
+       "type": "minecraft:condition",
+       "value": {
+        "PublicBukkitValues": {
+         "slimetinker:st_material_rod": "COPPER"
+        }
+       }
+      },
+      "on_true": {
+       "model": "slimetinker:tools/rod/pick/gold",
+       "type": "minecraft:model"
+      },
+      "predicate": "minecraft:custom_data",
+      "property": "minecraft:component",
+      "type": "minecraft:condition",
+      "value": {
+       "PublicBukkitValues": {
+        "slimetinker:st_material_rod": "GOLD"
+       }
+      }
+     },
+     "on_true": {
+      "model": "slimetinker:tools/rod/pick/iron",
+      "type": "minecraft:model"
+     },
+     "predicate": "minecraft:custom_data",
+     "property": "minecraft:component",
+     "type": "minecraft:condition",
+     "value": {
+      "PublicBukkitValues": {
+       "slimetinker:st_material_rod": "IRON"
+      }
+     }
+    },
+    {
+     "on_false": {
+      "on_false": {
+       "on_false": {
+        "on_false": {
+         "on_false": {
+          "on_false": {
+           "on_false": {
+            "on_false": {
+             "on_false": {
+              "on_false": {
+               "on_false": {
+                "on_false": {
+                 "on_false": {
+                  "on_false": {
+                   "on_false": {
+                    "on_false": {
+                     "on_false": {
+                      "on_false": {
+                       "on_false": {
+                        "on_false": {
+                         "on_false": {
+                          "on_false": {
+                           "on_false": {
+                            "on_false": {
+                             "on_false": {
+                              "on_false": {
+                               "on_false": {
+                                "model": "@",
+                                "type": "minecraft:model"
+                               },
+                               "on_true": {
+                                "model": "slimetinker:tools/head/pick/smithium",
+                                "type": "minecraft:model"
+                               },
+                               "predicate": "minecraft:custom_data",
+                               "property": "minecraft:component",
+                               "type": "minecraft:condition",
+                               "value": {
+                                "PublicBukkitValues": {
+                                 "slimetinker:st_material_head": "SMITHIUM"
+                                }
+                               }
+                              },
+                              "on_true": {
+                               "model": "slimetinker:tools/head/pick/niceinium",
+                               "type": "minecraft:model"
+                              },
+                              "predicate": "minecraft:custom_data",
+                              "property": "minecraft:component",
+                              "type": "minecraft:condition",
+                              "value": {
+                               "PublicBukkitValues": {
+                                "slimetinker:st_material_head": "NICEINIUM"
+                               }
+                              }
+                             },
+                             "on_true": {
+                              "model": "slimetinker:tools/head/pick/boomerite",
+                              "type": "minecraft:model"
+                             },
+                             "predicate": "minecraft:custom_data",
+                             "property": "minecraft:component",
+                             "type": "minecraft:condition",
+                             "value": {
+                              "PublicBukkitValues": {
+                               "slimetinker:st_material_head": "BOOMERITE"
+                              }
+                             }
+                            },
+                            "on_true": {
+                             "model": "slimetinker:tools/head/pick/ferrosilicon",
+                             "type": "minecraft:model"
+                            },
+                            "predicate": "minecraft:custom_data",
+                            "property": "minecraft:component",
+                            "type": "minecraft:condition",
+                            "value": {
+                             "PublicBukkitValues": {
+                              "slimetinker:st_material_head": "FERROSILICON"
+                             }
+                            }
+                           },
+                           "on_true": {
+                            "model": "slimetinker:tools/head/pick/reinforced_alloy",
+                            "type": "minecraft:model"
+                           },
+                           "predicate": "minecraft:custom_data",
+                           "property": "minecraft:component",
+                           "type": "minecraft:condition",
+                           "value": {
+                            "PublicBukkitValues": {
+                             "slimetinker:st_material_head": "REINFORCED_ALLOY"
+                            }
+                           }
+                          },
+                          "on_true": {
+                           "model": "slimetinker:tools/head/pick/cobalt",
+                           "type": "minecraft:model"
+                          },
+                          "predicate": "minecraft:custom_data",
+                          "property": "minecraft:component",
+                          "type": "minecraft:condition",
+                          "value": {
+                           "PublicBukkitValues": {
+                            "slimetinker:st_material_head": "COBALT"
+                           }
+                          }
+                         },
+                         "on_true": {
+                          "model": "slimetinker:tools/head/pick/nickel",
+                          "type": "minecraft:model"
+                         },
+                         "predicate": "minecraft:custom_data",
+                         "property": "minecraft:component",
+                         "type": "minecraft:condition",
+                         "value": {
+                          "PublicBukkitValues": {
+                           "slimetinker:st_material_head": "NICKEL"
+                          }
+                         }
+                        },
+                        "on_true": {
+                         "model": "slimetinker:tools/head/pick/aluminum_brass",
+                         "type": "minecraft:model"
+                        },
+                        "predicate": "minecraft:custom_data",
+                        "property": "minecraft:component",
+                        "type": "minecraft:condition",
+                        "value": {
+                         "PublicBukkitValues": {
+                          "slimetinker:st_material_head": "ALUMINUM_BRASS"
+                         }
+                        }
+                       },
+                       "on_true": {
+                        "model": "slimetinker:tools/head/pick/brass",
+                        "type": "minecraft:model"
+                       },
+                       "predicate": "minecraft:custom_data",
+                       "property": "minecraft:component",
+                       "type": "minecraft:condition",
+                       "value": {
+                        "PublicBukkitValues": {
+                         "slimetinker:st_material_head": "BRASS"
+                        }
+                       }
+                      },
+                      "on_true": {
+                       "model": "slimetinker:tools/head/pick/billon",
+                       "type": "minecraft:model"
+                      },
+                      "predicate": "minecraft:custom_data",
+                      "property": "minecraft:component",
+                      "type": "minecraft:condition",
+                      "value": {
+                       "PublicBukkitValues": {
+                        "slimetinker:st_material_head": "BILLON"
+                       }
+                      }
+                     },
+                     "on_true": {
+                      "model": "slimetinker:tools/head/pick/solder",
+                      "type": "minecraft:model"
+                     },
+                     "predicate": "minecraft:custom_data",
+                     "property": "minecraft:component",
+                     "type": "minecraft:condition",
+                     "value": {
+                      "PublicBukkitValues": {
+                       "slimetinker:st_material_head": "SOLDER"
+                      }
+                     }
+                    },
+                    "on_true": {
+                     "model": "slimetinker:tools/head/pick/corinthian_bronze",
+                     "type": "minecraft:model"
+                    },
+                    "predicate": "minecraft:custom_data",
+                    "property": "minecraft:component",
+                    "type": "minecraft:condition",
+                    "value": {
+                     "PublicBukkitValues": {
+                      "slimetinker:st_material_head": "CORINTHIAN_BRONZE"
+                     }
+                    }
+                   },
+                   "on_true": {
+                    "model": "slimetinker:tools/head/pick/hardened_metal",
+                    "type": "minecraft:model"
+                   },
+                   "predicate": "minecraft:custom_data",
+                   "property": "minecraft:component",
+                   "type": "minecraft:condition",
+                   "value": {
+                    "PublicBukkitValues": {
+                     "slimetinker:st_material_head": "HARDENED_METAL"
+                    }
+                   }
+                  },
+                  "on_true": {
+                   "model": "slimetinker:tools/head/pick/aluminum_bronze",
+                   "type": "minecraft:model"
+                  },
+                  "predicate": "minecraft:custom_data",
+                  "property": "minecraft:component",
+                  "type": "minecraft:condition",
+                  "value": {
+                   "PublicBukkitValues": {
+                    "slimetinker:st_material_head": "ALUMINUM_BRONZE"
+                   }
+                  }
+                 },
+                 "on_true": {
+                  "model": "slimetinker:tools/head/pick/bronze",
+                  "type": "minecraft:model"
+                 },
+                 "predicate": "minecraft:custom_data",
+                 "property": "minecraft:component",
+                 "type": "minecraft:condition",
+                 "value": {
+                  "PublicBukkitValues": {
+                   "slimetinker:st_material_head": "BRONZE"
+                  }
+                 }
+                },
+                "on_true": {
+                 "model": "slimetinker:tools/head/pick/duralium",
+                 "type": "minecraft:model"
+                },
+                "predicate": "minecraft:custom_data",
+                "property": "minecraft:component",
+                "type": "minecraft:condition",
+                "value": {
+                 "PublicBukkitValues": {
+                  "slimetinker:st_material_head": "DURALIUM"
+                 }
+                }
+               },
+               "on_true": {
+                "model": "slimetinker:tools/head/pick/damascus_steel",
+                "type": "minecraft:model"
+               },
+               "predicate": "minecraft:custom_data",
+               "property": "minecraft:component",
+               "type": "minecraft:condition",
+               "value": {
+                "PublicBukkitValues": {
+                 "slimetinker:st_material_head": "DAMASCUS_STEEL"
+                }
+               }
+              },
+              "on_true": {
+               "model": "slimetinker:tools/head/pick/steel",
+               "type": "minecraft:model"
+              },
+              "predicate": "minecraft:custom_data",
+              "property": "minecraft:component",
+              "type": "minecraft:condition",
+              "value": {
+               "PublicBukkitValues": {
+                "slimetinker:st_material_head": "STEEL"
+               }
+              }
+             },
+             "on_true": {
+              "model": "slimetinker:tools/head/pick/magnesium",
+              "type": "minecraft:model"
+             },
+             "predicate": "minecraft:custom_data",
+             "property": "minecraft:component",
+             "type": "minecraft:condition",
+             "value": {
+              "PublicBukkitValues": {
+               "slimetinker:st_material_head": "MAGNESIUM"
+              }
+             }
+            },
+            "on_true": {
+             "model": "slimetinker:tools/head/pick/zinc",
+             "type": "minecraft:model"
+            },
+            "predicate": "minecraft:custom_data",
+            "property": "minecraft:component",
+            "type": "minecraft:condition",
+            "value": {
+             "PublicBukkitValues": {
+              "slimetinker:st_material_head": "ZINC"
+             }
+            }
+           },
+           "on_true": {
+            "model": "slimetinker:tools/head/pick/tin",
+            "type": "minecraft:model"
+           },
+           "predicate": "minecraft:custom_data",
+           "property": "minecraft:component",
+           "type": "minecraft:condition",
+           "value": {
+            "PublicBukkitValues": {
+             "slimetinker:st_material_head": "TIN"
+            }
+           }
+          },
+          "on_true": {
+           "model": "slimetinker:tools/head/pick/aluminum",
+           "type": "minecraft:model"
+          },
+          "predicate": "minecraft:custom_data",
+          "property": "minecraft:component",
+          "type": "minecraft:condition",
+          "value": {
+           "PublicBukkitValues": {
+            "slimetinker:st_material_head": "ALUMINUM"
+           }
+          }
+         },
+         "on_true": {
+          "model": "slimetinker:tools/head/pick/silver",
+          "type": "minecraft:model"
+         },
+         "predicate": "minecraft:custom_data",
+         "property": "minecraft:component",
+         "type": "minecraft:condition",
+         "value": {
+          "PublicBukkitValues": {
+           "slimetinker:st_material_head": "SILVER"
+          }
+         }
+        },
+        "on_true": {
+         "model": "slimetinker:tools/head/pick/lead",
+         "type": "minecraft:model"
+        },
+        "predicate": "minecraft:custom_data",
+        "property": "minecraft:component",
+        "type": "minecraft:condition",
+        "value": {
+         "PublicBukkitValues": {
+          "slimetinker:st_material_head": "LEAD"
+         }
+        }
+       },
+       "on_true": {
+        "model": "slimetinker:tools/head/pick/copper",
+        "type": "minecraft:model"
+       },
+       "predicate": "minecraft:custom_data",
+       "property": "minecraft:component",
+       "type": "minecraft:condition",
+       "value": {
+        "PublicBukkitValues": {
+         "slimetinker:st_material_head": "COPPER"
+        }
+       }
+      },
+      "on_true": {
+       "model": "slimetinker:tools/head/pick/gold",
+       "type": "minecraft:model"
+      },
+      "predicate": "minecraft:custom_data",
+      "property": "minecraft:component",
+      "type": "minecraft:condition",
+      "value": {
+       "PublicBukkitValues": {
+        "slimetinker:st_material_head": "GOLD"
+       }
+      }
+     },
+     "on_true": {
+      "model": "slimetinker:tools/head/pick/iron",
+      "type": "minecraft:model"
+     },
+     "predicate": "minecraft:custom_data",
+     "property": "minecraft:component",
+     "type": "minecraft:condition",
+     "value": {
+      "PublicBukkitValues": {
+       "slimetinker:st_material_head": "IRON"
+      }
+     }
+    },
+    {
+     "on_false": {
+      "on_false": {
+       "on_false": {
+        "on_false": {
+         "on_false": {
+          "on_false": {
+           "on_false": {
+            "on_false": {
+             "on_false": {
+              "type": "minecraft:empty"
+             },
+             "on_true": {
+              "model": "slimetinker:tools/bind/pick/weeping_vine",
+              "type": "minecraft:model"
+             },
+             "predicate": "minecraft:custom_data",
+             "property": "minecraft:component",
+             "type": "minecraft:condition",
+             "value": {
+              "PublicBukkitValues": {
+               "slimetinker:st_material_binder": "WEEPING_VINE"
+              }
+             }
+            },
+            "on_true": {
+             "model": "slimetinker:tools/bind/pick/warped_root",
+             "type": "minecraft:model"
+            },
+            "predicate": "minecraft:custom_data",
+            "property": "minecraft:component",
+            "type": "minecraft:condition",
+            "value": {
+             "PublicBukkitValues": {
+              "slimetinker:st_material_binder": "WARPED_ROOT"
+             }
+            }
+           },
+           "on_true": {
+            "model": "slimetinker:tools/bind/pick/vine",
+            "type": "minecraft:model"
+           },
+           "predicate": "minecraft:custom_data",
+           "property": "minecraft:component",
+           "type": "minecraft:condition",
+           "value": {
+            "PublicBukkitValues": {
+             "slimetinker:st_material_binder": "VINE"
+            }
+           }
+          },
+          "on_true": {
+           "model": "slimetinker:tools/bind/pick/twisted_vine",
+           "type": "minecraft:model"
+          },
+          "predicate": "minecraft:custom_data",
+          "property": "minecraft:component",
+          "type": "minecraft:condition",
+          "value": {
+           "PublicBukkitValues": {
+            "slimetinker:st_material_binder": "TWISTED_VINE"
+           }
+          }
+         },
+         "on_true": {
+          "model": "slimetinker:tools/bind/pick/string",
+          "type": "minecraft:model"
+         },
+         "predicate": "minecraft:custom_data",
+         "property": "minecraft:component",
+         "type": "minecraft:condition",
+         "value": {
+          "PublicBukkitValues": {
+           "slimetinker:st_material_binder": "STRING"
+          }
+         }
+        },
+        "on_true": {
+         "model": "slimetinker:tools/bind/pick/slime",
+         "type": "minecraft:model"
+        },
+        "predicate": "minecraft:custom_data",
+        "property": "minecraft:component",
+        "type": "minecraft:condition",
+        "value": {
+         "PublicBukkitValues": {
+          "slimetinker:st_material_binder": "SLIME"
+         }
+        }
+       },
+       "on_true": {
+        "model": "slimetinker:tools/bind/pick/silicon",
+        "type": "minecraft:model"
+       },
+       "predicate": "minecraft:custom_data",
+       "property": "minecraft:component",
+       "type": "minecraft:condition",
+       "value": {
+        "PublicBukkitValues": {
+         "slimetinker:st_material_binder": "SILICON"
+        }
+       }
+      },
+      "on_true": {
+       "model": "slimetinker:tools/bind/pick/leather",
+       "type": "minecraft:model"
+      },
+      "predicate": "minecraft:custom_data",
+      "property": "minecraft:component",
+      "type": "minecraft:condition",
+      "value": {
+       "PublicBukkitValues": {
+        "slimetinker:st_material_binder": "LEATHER"
+       }
+      }
+     },
+     "on_true": {
+      "model": "slimetinker:tools/bind/pick/crimson_root",
+      "type": "minecraft:model"
+     },
+     "predicate": "minecraft:custom_data",
+     "property": "minecraft:component",
+     "type": "minecraft:condition",
+     "value": {
+      "PublicBukkitValues": {
+       "slimetinker:st_material_binder": "CRIMSON_ROOT"
+      }
+     }
+    }
+   ],
+   "type": "minecraft:composite"
+  },
+  "bases": {
+   "diamond_pickaxe": [
+    "slimetinker:tools/rod/pick/wood",
+    "slimetinker:tools/head/pick/diamond_head",
+    null
+   ],
+   "golden_pickaxe": [
+    "slimetinker:tools/rod/pick/wood",
+    "slimetinker:tools/head/pick/golden_head",
+    null
+   ],
+   "iron_pickaxe": [
+    "slimetinker:tools/rod/pick/wood",
+    "slimetinker:tools/head/pick/iron_head",
+    null
+   ],
+   "netherite_pickaxe": [
+    "slimetinker:tools/rod/pick/netherite",
+    "slimetinker:tools/head/pick/netherite_head",
+    null
+   ],
+   "stone_pickaxe": [
+    "slimetinker:tools/rod/pick/wood",
+    "slimetinker:tools/head/pick/stone_head",
+    null
+   ],
+   "wooden_pickaxe": [
+    "slimetinker:tools/rod/pick/wood",
+    "slimetinker:tools/head/pick/wooden_head",
+    null
+   ]
+  }
+ },
+ "SHOVEL": {
+  "model": {
+   "models": [
+    {
+     "on_false": {
+      "on_false": {
+       "on_false": {
+        "on_false": {
+         "on_false": {
+          "on_false": {
+           "on_false": {
+            "on_false": {
+             "on_false": {
+              "on_false": {
+               "on_false": {
+                "on_false": {
+                 "on_false": {
+                  "on_false": {
+                   "on_false": {
+                    "on_false": {
+                     "on_false": {
+                      "on_false": {
+                       "on_false": {
+                        "on_false": {
+                         "on_false": {
+                          "on_false": {
+                           "on_false": {
+                            "on_false": {
+                             "on_false": {
+                              "model": "@",
+                              "type": "minecraft:model"
+                             },
+                             "on_true": {
+                              "model": "slimetinker:tools/rod/shovel/smithium",
+                              "type": "minecraft:model"
+                             },
+                             "predicate": "minecraft:custom_data",
+                             "property": "minecraft:component",
+                             "type": "minecraft:condition",
+                             "value": {
+                              "PublicBukkitValues": {
+                               "slimetinker:st_material_rod": "SMITHIUM"
+                              }
+                             }
+                            },
+                            "on_true": {
+                             "model": "slimetinker:tools/rod/shovel/redstone_alloy",
+                             "type": "minecraft:model"
+                            },
+                            "predicate": "minecraft:custom_data",
+                            "property": "minecraft:component",
+                            "type": "minecraft:condition",
+                            "value": {
+                             "PublicBukkitValues": {
+                              "slimetinker:st_material_rod": "REDSTONE_ALLOY"
+                             }
+                            }
+                           },
+                           "on_true": {
+                            "model": "slimetinker:tools/rod/shovel/reinforced_alloy",
+                            "type": "minecraft:model"
+                           },
+                           "predicate": "minecraft:custom_data",
+                           "property": "minecraft:component",
+                           "type": "minecraft:condition",
+                           "value": {
+                            "PublicBukkitValues": {
+                             "slimetinker:st_material_rod": "REINFORCED_ALLOY"
+                            }
+                           }
+                          },
+                          "on_true": {
+                           "model": "slimetinker:tools/rod/shovel/cobalt",
+                           "type": "minecraft:model"
+                          },
+                          "predicate": "minecraft:custom_data",
+                          "property": "minecraft:component",
+                          "type": "minecraft:condition",
+                          "value": {
+                           "PublicBukkitValues": {
+                            "slimetinker:st_material_rod": "COBALT"
+                           }
+                          }
+                         },
+                         "on_true": {
+                          "model": "slimetinker:tools/rod/shovel/nickel",
+                          "type": "minecraft:model"
+                         },
+                         "predicate": "minecraft:custom_data",
+                         "property": "minecraft:component",
+                         "type": "minecraft:condition",
+                         "value": {
+                          "PublicBukkitValues": {
+                           "slimetinker:st_material_rod": "NICKEL"
+                          }
+                         }
+                        },
+                        "on_true": {
+                         "model": "slimetinker:tools/rod/shovel/aluminum_brass",
+                         "type": "minecraft:model"
+                        },
+                        "predicate": "minecraft:custom_data",
+                        "property": "minecraft:component",
+                        "type": "minecraft:condition",
+                        "value": {
+                         "PublicBukkitValues": {
+                          "slimetinker:st_material_rod": "ALUMINUM_BRASS"
+                         }
+                        }
+                       },
+                       "on_true": {
+                        "model": "slimetinker:tools/rod/shovel/brass",
+                        "type": "minecraft:model"
+                       },
+                       "predicate": "minecraft:custom_data",
+                       "property": "minecraft:component",
+                       "type": "minecraft:condition",
+                       "value": {
+                        "PublicBukkitValues": {
+                         "slimetinker:st_material_rod": "BRASS"
+                        }
+                       }
+                      },
+                      "on_true": {
+                       "model": "slimetinker:tools/rod/shovel/billon",
+                       "type": "minecraft:model"
+                      },
+                      "predicate": "minecraft:custom_data",
+                      "property": "minecraft:component",
+                      "type": "minecraft:condition",
+                      "value": {
+                       "PublicBukkitValues": {
+                        "slimetinker:st_material_rod": "BILLON"
+                       }
+                      }
+                     },
+                     "on_true": {
+                      "model": "slimetinker:tools/rod/shovel/solder",
+                      "type": "minecraft:model"
+                     },
+                     "predicate": "minecraft:custom_data",
+                     "property": "minecraft:component",
+                     "type": "minecraft:condition",
+                     "value": {
+                      "PublicBukkitValues": {
+                       "slimetinker:st_material_rod": "SOLDER"
+                      }
+                     }
+                    },
+                    "on_true": {
+                     "model": "slimetinker:tools/rod/shovel/corinthian_bronze",
+                     "type": "minecraft:model"
+                    },
+                    "predicate": "minecraft:custom_data",
+                    "property": "minecraft:component",
+                    "type": "minecraft:condition",
+                    "value": {
+                     "PublicBukkitValues": {
+                      "slimetinker:st_material_rod": "CORINTHIAN_BRONZE"
+                     }
+                    }
+                   },
+                   "on_true": {
+                    "model": "slimetinker:tools/rod/shovel/hardened_metal",
+                    "type": "minecraft:model"
+                   },
+                   "predicate": "minecraft:custom_data",
+                   "property": "minecraft:component",
+                   "type": "minecraft:condition",
+                   "value": {
+                    "PublicBukkitValues": {
+                     "slimetinker:st_material_rod": "HARDENED_METAL"
+                    }
+                   }
+                  },
+                  "on_true": {
+                   "model": "slimetinker:tools/rod/shovel/aluminum_bronze",
+                   "type": "minecraft:model"
+                  },
+                  "predicate": "minecraft:custom_data",
+                  "property": "minecraft:component",
+                  "type": "minecraft:condition",
+                  "value": {
+                   "PublicBukkitValues": {
+                    "slimetinker:st_material_rod": "ALUMINUM_BRONZE"
+                   }
+                  }
+                 },
+                 "on_true": {
+                  "model": "slimetinker:tools/rod/shovel/bronze",
+                  "type": "minecraft:model"
+                 },
+                 "predicate": "minecraft:custom_data",
+                 "property": "minecraft:component",
+                 "type": "minecraft:condition",
+                 "value": {
+                  "PublicBukkitValues": {
+                   "slimetinker:st_material_rod": "BRONZE"
+                  }
+                 }
+                },
+                "on_true": {
+                 "model": "slimetinker:tools/rod/shovel/duralium",
+                 "type": "minecraft:model"
+                },
+                "predicate": "minecraft:custom_data",
+                "property": "minecraft:component",
+                "type": "minecraft:condition",
+                "value": {
+                 "PublicBukkitValues": {
+                  "slimetinker:st_material_rod": "DURALIUM"
+                 }
+                }
+               },
+               "on_true": {
+                "model": "slimetinker:tools/rod/shovel/damascus_steel",
+                "type": "minecraft:model"
+               },
+               "predicate": "minecraft:custom_data",
+               "property": "minecraft:component",
+               "type": "minecraft:condition",
+               "value": {
+                "PublicBukkitValues": {
+                 "slimetinker:st_material_rod": "DAMASCUS_STEEL"
+                }
+               }
+              },
+              "on_true": {
+               "model": "slimetinker:tools/rod/shovel/steel",
+               "type": "minecraft:model"
+              },
+              "predicate": "minecraft:custom_data",
+              "property": "minecraft:component",
+              "type": "minecraft:condition",
+              "value": {
+               "PublicBukkitValues": {
+                "slimetinker:st_material_rod": "STEEL"
+               }
+              }
+             },
+             "on_true": {
+              "model": "slimetinker:tools/rod/shovel/magnesium",
+              "type": "minecraft:model"
+             },
+             "predicate": "minecraft:custom_data",
+             "property": "minecraft:component",
+             "type": "minecraft:condition",
+             "value": {
+              "PublicBukkitValues": {
+               "slimetinker:st_material_rod": "MAGNESIUM"
+              }
+             }
+            },
+            "on_true": {
+             "model": "slimetinker:tools/rod/shovel/zinc",
+             "type": "minecraft:model"
+            },
+            "predicate": "minecraft:custom_data",
+            "property": "minecraft:component",
+            "type": "minecraft:condition",
+            "value": {
+             "PublicBukkitValues": {
+              "slimetinker:st_material_rod": "ZINC"
+             }
+            }
+           },
+           "on_true": {
+            "model": "slimetinker:tools/rod/shovel/tin",
+            "type": "minecraft:model"
+           },
+           "predicate": "minecraft:custom_data",
+           "property": "minecraft:component",
+           "type": "minecraft:condition",
+           "value": {
+            "PublicBukkitValues": {
+             "slimetinker:st_material_rod": "TIN"
+            }
+           }
+          },
+          "on_true": {
+           "model": "slimetinker:tools/rod/shovel/aluminum",
+           "type": "minecraft:model"
+          },
+          "predicate": "minecraft:custom_data",
+          "property": "minecraft:component",
+          "type": "minecraft:condition",
+          "value": {
+           "PublicBukkitValues": {
+            "slimetinker:st_material_rod": "ALUMINUM"
+           }
+          }
+         },
+         "on_true": {
+          "model": "slimetinker:tools/rod/shovel/silver",
+          "type": "minecraft:model"
+         },
+         "predicate": "minecraft:custom_data",
+         "property": "minecraft:component",
+         "type": "minecraft:condition",
+         "value": {
+          "PublicBukkitValues": {
+           "slimetinker:st_material_rod": "SILVER"
+          }
+         }
+        },
+        "on_true": {
+         "model": "slimetinker:tools/rod/shovel/lead",
+         "type": "minecraft:model"
+        },
+        "predicate": "minecraft:custom_data",
+        "property": "minecraft:component",
+        "type": "minecraft:condition",
+        "value": {
+         "PublicBukkitValues": {
+          "slimetinker:st_material_rod": "LEAD"
+         }
+        }
+       },
+       "on_true": {
+        "model": "slimetinker:tools/rod/shovel/copper",
+        "type": "minecraft:model"
+       },
+       "predicate": "minecraft:custom_data",
+       "property": "minecraft:component",
+       "type": "minecraft:condition",
+       "value": {
+        "PublicBukkitValues": {
+         "slimetinker:st_material_rod": "COPPER"
+        }
+       }
+      },
+      "on_true": {
+       "model": "slimetinker:tools/rod/shovel/gold",
+       "type": "minecraft:model"
+      },
+      "predicate": "minecraft:custom_data",
+      "property": "minecraft:component",
+      "type": "minecraft:condition",
+      "value": {
+       "PublicBukkitValues": {
+        "slimetinker:st_material_rod": "GOLD"
+       }
+      }
+     },
+     "on_true": {
+      "model": "slimetinker:tools/rod/shovel/iron",
+      "type": "minecraft:model"
+     },
+     "predicate": "minecraft:custom_data",
+     "property": "minecraft:component",
+     "type": "minecraft:condition",
+     "value": {
+      "PublicBukkitValues": {
+       "slimetinker:st_material_rod": "IRON"
+      }
+     }
+    },
+    {
+     "on_false": {
+      "on_false": {
+       "on_false": {
+        "on_false": {
+         "on_false": {
+          "on_false": {
+           "on_false": {
+            "on_false": {
+             "on_false": {
+              "on_false": {
+               "on_false": {
+                "on_false": {
+                 "on_false": {
+                  "on_false": {
+                   "on_false": {
+                    "on_false": {
+                     "on_false": {
+                      "on_false": {
+                       "on_false": {
+                        "on_false": {
+                         "on_false": {
+                          "on_false": {
+                           "on_false": {
+                            "on_false": {
+                             "on_false": {
+                              "on_false": {
+                               "on_false": {
+                                "model": "@",
+                                "type": "minecraft:model"
+                               },
+                               "on_true": {
+                                "model": "slimetinker:tools/head/shovel/smithium",
+                                "type": "minecraft:model"
+                               },
+                               "predicate": "minecraft:custom_data",
+                               "property": "minecraft:component",
+                               "type": "minecraft:condition",
+                               "value": {
+                                "PublicBukkitValues": {
+                                 "slimetinker:st_material_head": "SMITHIUM"
+                                }
+                               }
+                              },
+                              "on_true": {
+                               "model": "slimetinker:tools/head/shovel/niceinium",
+                               "type": "minecraft:model"
+                              },
+                              "predicate": "minecraft:custom_data",
+                              "property": "minecraft:component",
+                              "type": "minecraft:condition",
+                              "value": {
+                               "PublicBukkitValues": {
+                                "slimetinker:st_material_head": "NICEINIUM"
+                               }
+                              }
+                             },
+                             "on_true": {
+                              "model": "slimetinker:tools/head/shovel/boomerite",
+                              "type": "minecraft:model"
+                             },
+                             "predicate": "minecraft:custom_data",
+                             "property": "minecraft:component",
+                             "type": "minecraft:condition",
+                             "value": {
+                              "PublicBukkitValues": {
+                               "slimetinker:st_material_head": "BOOMERITE"
+                              }
+                             }
+                            },
+                            "on_true": {
+                             "model": "slimetinker:tools/head/shovel/ferrosilicon",
+                             "type": "minecraft:model"
+                            },
+                            "predicate": "minecraft:custom_data",
+                            "property": "minecraft:component",
+                            "type": "minecraft:condition",
+                            "value": {
+                             "PublicBukkitValues": {
+                              "slimetinker:st_material_head": "FERROSILICON"
+                             }
+                            }
+                           },
+                           "on_true": {
+                            "model": "slimetinker:tools/head/shovel/reinforced_alloy",
+                            "type": "minecraft:model"
+                           },
+                           "predicate": "minecraft:custom_data",
+                           "property": "minecraft:component",
+                           "type": "minecraft:condition",
+                           "value": {
+                            "PublicBukkitValues": {
+                             "slimetinker:st_material_head": "REINFORCED_ALLOY"
+                            }
+                           }
+                          },
+                          "on_true": {
+                           "model": "slimetinker:tools/head/shovel/cobalt",
+                           "type": "minecraft:model"
+                          },
+                          "predicate": "minecraft:custom_data",
+                          "property": "minecraft:component",
+                          "type": "minecraft:condition",
+                          "value": {
+                           "PublicBukkitValues": {
+                            "slimetinker:st_material_head": "COBALT"
+                           }
+                          }
+                         },
+                         "on_true": {
+                          "model": "slimetinker:tools/head/shovel/nickel",
+                          "type": "minecraft:model"
+                         },
+                         "predicate": "minecraft:custom_data",
+                         "property": "minecraft:component",
+                         "type": "minecraft:condition",
+                         "value": {
+                          "PublicBukkitValues": {
+                           "slimetinker:st_material_head": "NICKEL"
+                          }
+                         }
+                        },
+                        "on_true": {
+                         "model": "slimetinker:tools/head/shovel/aluminum_brass",
+                         "type": "minecraft:model"
+                        },
+                        "predicate": "minecraft:custom_data",
+                        "property": "minecraft:component",
+                        "type": "minecraft:condition",
+                        "value": {
+                         "PublicBukkitValues": {
+                          "slimetinker:st_material_head": "ALUMINUM_BRASS"
+                         }
+                        }
+                       },
+                       "on_true": {
+                        "model": "slimetinker:tools/head/shovel/brass",
+                        "type": "minecraft:model"
+                       },
+                       "predicate": "minecraft:custom_data",
+                       "property": "minecraft:component",
+                       "type": "minecraft:condition",
+                       "value": {
+                        "PublicBukkitValues": {
+                         "slimetinker:st_material_head": "BRASS"
+                        }
+                       }
+                      },
+                      "on_true": {
+                       "model": "slimetinker:tools/head/shovel/billon",
+                       "type": "minecraft:model"
+                      },
+                      "predicate": "minecraft:custom_data",
+                      "property": "minecraft:component",
+                      "type": "minecraft:condition",
+                      "value": {
+                       "PublicBukkitValues": {
+                        "slimetinker:st_material_head": "BILLON"
+                       }
+                      }
+                     },
+                     "on_true": {
+                      "model": "slimetinker:tools/head/shovel/solder",
+                      "type": "minecraft:model"
+                     },
+                     "predicate": "minecraft:custom_data",
+                     "property": "minecraft:component",
+                     "type": "minecraft:condition",
+                     "value": {
+                      "PublicBukkitValues": {
+                       "slimetinker:st_material_head": "SOLDER"
+                      }
+                     }
+                    },
+                    "on_true": {
+                     "model": "slimetinker:tools/head/shovel/corinthian_bronze",
+                     "type": "minecraft:model"
+                    },
+                    "predicate": "minecraft:custom_data",
+                    "property": "minecraft:component",
+                    "type": "minecraft:condition",
+                    "value": {
+                     "PublicBukkitValues": {
+                      "slimetinker:st_material_head": "CORINTHIAN_BRONZE"
+                     }
+                    }
+                   },
+                   "on_true": {
+                    "model": "slimetinker:tools/head/shovel/hardened_metal",
+                    "type": "minecraft:model"
+                   },
+                   "predicate": "minecraft:custom_data",
+                   "property": "minecraft:component",
+                   "type": "minecraft:condition",
+                   "value": {
+                    "PublicBukkitValues": {
+                     "slimetinker:st_material_head": "HARDENED_METAL"
+                    }
+                   }
+                  },
+                  "on_true": {
+                   "model": "slimetinker:tools/head/shovel/aluminum_bronze",
+                   "type": "minecraft:model"
+                  },
+                  "predicate": "minecraft:custom_data",
+                  "property": "minecraft:component",
+                  "type": "minecraft:condition",
+                  "value": {
+                   "PublicBukkitValues": {
+                    "slimetinker:st_material_head": "ALUMINUM_BRONZE"
+                   }
+                  }
+                 },
+                 "on_true": {
+                  "model": "slimetinker:tools/head/shovel/bronze",
+                  "type": "minecraft:model"
+                 },
+                 "predicate": "minecraft:custom_data",
+                 "property": "minecraft:component",
+                 "type": "minecraft:condition",
+                 "value": {
+                  "PublicBukkitValues": {
+                   "slimetinker:st_material_head": "BRONZE"
+                  }
+                 }
+                },
+                "on_true": {
+                 "model": "slimetinker:tools/head/shovel/duralium",
+                 "type": "minecraft:model"
+                },
+                "predicate": "minecraft:custom_data",
+                "property": "minecraft:component",
+                "type": "minecraft:condition",
+                "value": {
+                 "PublicBukkitValues": {
+                  "slimetinker:st_material_head": "DURALIUM"
+                 }
+                }
+               },
+               "on_true": {
+                "model": "slimetinker:tools/head/shovel/damascus_steel",
+                "type": "minecraft:model"
+               },
+               "predicate": "minecraft:custom_data",
+               "property": "minecraft:component",
+               "type": "minecraft:condition",
+               "value": {
+                "PublicBukkitValues": {
+                 "slimetinker:st_material_head": "DAMASCUS_STEEL"
+                }
+               }
+              },
+              "on_true": {
+               "model": "slimetinker:tools/head/shovel/steel",
+               "type": "minecraft:model"
+              },
+              "predicate": "minecraft:custom_data",
+              "property": "minecraft:component",
+              "type": "minecraft:condition",
+              "value": {
+               "PublicBukkitValues": {
+                "slimetinker:st_material_head": "STEEL"
+               }
+              }
+             },
+             "on_true": {
+              "model": "slimetinker:tools/head/shovel/magnesium",
+              "type": "minecraft:model"
+             },
+             "predicate": "minecraft:custom_data",
+             "property": "minecraft:component",
+             "type": "minecraft:condition",
+             "value": {
+              "PublicBukkitValues": {
+               "slimetinker:st_material_head": "MAGNESIUM"
+              }
+             }
+            },
+            "on_true": {
+             "model": "slimetinker:tools/head/shovel/zinc",
+             "type": "minecraft:model"
+            },
+            "predicate": "minecraft:custom_data",
+            "property": "minecraft:component",
+            "type": "minecraft:condition",
+            "value": {
+             "PublicBukkitValues": {
+              "slimetinker:st_material_head": "ZINC"
+             }
+            }
+           },
+           "on_true": {
+            "model": "slimetinker:tools/head/shovel/tin",
+            "type": "minecraft:model"
+           },
+           "predicate": "minecraft:custom_data",
+           "property": "minecraft:component",
+           "type": "minecraft:condition",
+           "value": {
+            "PublicBukkitValues": {
+             "slimetinker:st_material_head": "TIN"
+            }
+           }
+          },
+          "on_true": {
+           "model": "slimetinker:tools/head/shovel/aluminum",
+           "type": "minecraft:model"
+          },
+          "predicate": "minecraft:custom_data",
+          "property": "minecraft:component",
+          "type": "minecraft:condition",
+          "value": {
+           "PublicBukkitValues": {
+            "slimetinker:st_material_head": "ALUMINUM"
+           }
+          }
+         },
+         "on_true": {
+          "model": "slimetinker:tools/head/shovel/silver",
+          "type": "minecraft:model"
+         },
+         "predicate": "minecraft:custom_data",
+         "property": "minecraft:component",
+         "type": "minecraft:condition",
+         "value": {
+          "PublicBukkitValues": {
+           "slimetinker:st_material_head": "SILVER"
+          }
+         }
+        },
+        "on_true": {
+         "model": "slimetinker:tools/head/shovel/lead",
+         "type": "minecraft:model"
+        },
+        "predicate": "minecraft:custom_data",
+        "property": "minecraft:component",
+        "type": "minecraft:condition",
+        "value": {
+         "PublicBukkitValues": {
+          "slimetinker:st_material_head": "LEAD"
+         }
+        }
+       },
+       "on_true": {
+        "model": "slimetinker:tools/head/shovel/copper",
+        "type": "minecraft:model"
+       },
+       "predicate": "minecraft:custom_data",
+       "property": "minecraft:component",
+       "type": "minecraft:condition",
+       "value": {
+        "PublicBukkitValues": {
+         "slimetinker:st_material_head": "COPPER"
+        }
+       }
+      },
+      "on_true": {
+       "model": "slimetinker:tools/head/shovel/gold",
+       "type": "minecraft:model"
+      },
+      "predicate": "minecraft:custom_data",
+      "property": "minecraft:component",
+      "type": "minecraft:condition",
+      "value": {
+       "PublicBukkitValues": {
+        "slimetinker:st_material_head": "GOLD"
+       }
+      }
+     },
+     "on_true": {
+      "model": "slimetinker:tools/head/shovel/iron",
+      "type": "minecraft:model"
+     },
+     "predicate": "minecraft:custom_data",
+     "property": "minecraft:component",
+     "type": "minecraft:condition",
+     "value": {
+      "PublicBukkitValues": {
+       "slimetinker:st_material_head": "IRON"
+      }
+     }
+    },
+    {
+     "on_false": {
+      "on_false": {
+       "on_false": {
+        "on_false": {
+         "on_false": {
+          "on_false": {
+           "on_false": {
+            "on_false": {
+             "on_false": {
+              "type": "minecraft:empty"
+             },
+             "on_true": {
+              "model": "slimetinker:tools/bind/shovel/weeping_vine",
+              "type": "minecraft:model"
+             },
+             "predicate": "minecraft:custom_data",
+             "property": "minecraft:component",
+             "type": "minecraft:condition",
+             "value": {
+              "PublicBukkitValues": {
+               "slimetinker:st_material_binder": "WEEPING_VINE"
+              }
+             }
+            },
+            "on_true": {
+             "model": "slimetinker:tools/bind/shovel/warped_root",
+             "type": "minecraft:model"
+            },
+            "predicate": "minecraft:custom_data",
+            "property": "minecraft:component",
+            "type": "minecraft:condition",
+            "value": {
+             "PublicBukkitValues": {
+              "slimetinker:st_material_binder": "WARPED_ROOT"
+             }
+            }
+           },
+           "on_true": {
+            "model": "slimetinker:tools/bind/shovel/vine",
+            "type": "minecraft:model"
+           },
+           "predicate": "minecraft:custom_data",
+           "property": "minecraft:component",
+           "type": "minecraft:condition",
+           "value": {
+            "PublicBukkitValues": {
+             "slimetinker:st_material_binder": "VINE"
+            }
+           }
+          },
+          "on_true": {
+           "model": "slimetinker:tools/bind/shovel/twisted_vine",
+           "type": "minecraft:model"
+          },
+          "predicate": "minecraft:custom_data",
+          "property": "minecraft:component",
+          "type": "minecraft:condition",
+          "value": {
+           "PublicBukkitValues": {
+            "slimetinker:st_material_binder": "TWISTED_VINE"
+           }
+          }
+         },
+         "on_true": {
+          "model": "slimetinker:tools/bind/shovel/string",
+          "type": "minecraft:model"
+         },
+         "predicate": "minecraft:custom_data",
+         "property": "minecraft:component",
+         "type": "minecraft:condition",
+         "value": {
+          "PublicBukkitValues": {
+           "slimetinker:st_material_binder": "STRING"
+          }
+         }
+        },
+        "on_true": {
+         "model": "slimetinker:tools/bind/shovel/slime",
+         "type": "minecraft:model"
+        },
+        "predicate": "minecraft:custom_data",
+        "property": "minecraft:component",
+        "type": "minecraft:condition",
+        "value": {
+         "PublicBukkitValues": {
+          "slimetinker:st_material_binder": "SLIME"
+         }
+        }
+       },
+       "on_true": {
+        "model": "slimetinker:tools/bind/shovel/silicon",
+        "type": "minecraft:model"
+       },
+       "predicate": "minecraft:custom_data",
+       "property": "minecraft:component",
+       "type": "minecraft:condition",
+       "value": {
+        "PublicBukkitValues": {
+         "slimetinker:st_material_binder": "SILICON"
+        }
+       }
+      },
+      "on_true": {
+       "model": "slimetinker:tools/bind/shovel/leather",
+       "type": "minecraft:model"
+      },
+      "predicate": "minecraft:custom_data",
+      "property": "minecraft:component",
+      "type": "minecraft:condition",
+      "value": {
+       "PublicBukkitValues": {
+        "slimetinker:st_material_binder": "LEATHER"
+       }
+      }
+     },
+     "on_true": {
+      "model": "slimetinker:tools/bind/shovel/crimson_root",
+      "type": "minecraft:model"
+     },
+     "predicate": "minecraft:custom_data",
+     "property": "minecraft:component",
+     "type": "minecraft:condition",
+     "value": {
+      "PublicBukkitValues": {
+       "slimetinker:st_material_binder": "CRIMSON_ROOT"
+      }
+     }
+    }
+   ],
+   "type": "minecraft:composite"
+  },
+  "bases": {
+   "diamond_shovel": [
+    "slimetinker:tools/rod/shovel/wood",
+    "slimetinker:tools/head/shovel/diamond_head",
+    null
+   ],
+   "golden_shovel": [
+    "slimetinker:tools/rod/shovel/wood",
+    "slimetinker:tools/head/shovel/golden_head",
+    null
+   ],
+   "iron_shovel": [
+    "slimetinker:tools/rod/shovel/wood",
+    "slimetinker:tools/head/shovel/iron_head",
+    null
+   ],
+   "netherite_shovel": [
+    "slimetinker:tools/rod/shovel/netherite",
+    "slimetinker:tools/head/shovel/netherite_head",
+    null
+   ],
+   "stone_shovel": [
+    "slimetinker:tools/rod/shovel/wood",
+    "slimetinker:tools/head/shovel/stone_head",
+    null
+   ],
+   "wooden_shovel": [
+    "slimetinker:tools/rod/shovel/wood",
+    "slimetinker:tools/head/shovel/wooden_head",
+    null
+   ]
+  }
+ },
+ "SWORD": {
+  "model": {
+   "models": [
+    {
+     "on_false": {
+      "on_false": {
+       "on_false": {
+        "on_false": {
+         "on_false": {
+          "on_false": {
+           "on_false": {
+            "on_false": {
+             "on_false": {
+              "on_false": {
+               "on_false": {
+                "on_false": {
+                 "on_false": {
+                  "on_false": {
+                   "on_false": {
+                    "on_false": {
+                     "on_false": {
+                      "on_false": {
+                       "on_false": {
+                        "on_false": {
+                         "on_false": {
+                          "on_false": {
+                           "on_false": {
+                            "on_false": {
+                             "on_false": {
+                              "model": "@",
+                              "type": "minecraft:model"
+                             },
+                             "on_true": {
+                              "model": "slimetinker:tools/rod/sword/smithium",
+                              "type": "minecraft:model"
+                             },
+                             "predicate": "minecraft:custom_data",
+                             "property": "minecraft:component",
+                             "type": "minecraft:condition",
+                             "value": {
+                              "PublicBukkitValues": {
+                               "slimetinker:st_material_rod": "SMITHIUM"
+                              }
+                             }
+                            },
+                            "on_true": {
+                             "model": "slimetinker:tools/rod/sword/redstone_alloy",
+                             "type": "minecraft:model"
+                            },
+                            "predicate": "minecraft:custom_data",
+                            "property": "minecraft:component",
+                            "type": "minecraft:condition",
+                            "value": {
+                             "PublicBukkitValues": {
+                              "slimetinker:st_material_rod": "REDSTONE_ALLOY"
+                             }
+                            }
+                           },
+                           "on_true": {
+                            "model": "slimetinker:tools/rod/sword/reinforced_alloy",
+                            "type": "minecraft:model"
+                           },
+                           "predicate": "minecraft:custom_data",
+                           "property": "minecraft:component",
+                           "type": "minecraft:condition",
+                           "value": {
+                            "PublicBukkitValues": {
+                             "slimetinker:st_material_rod": "REINFORCED_ALLOY"
+                            }
+                           }
+                          },
+                          "on_true": {
+                           "model": "slimetinker:tools/rod/sword/cobalt",
+                           "type": "minecraft:model"
+                          },
+                          "predicate": "minecraft:custom_data",
+                          "property": "minecraft:component",
+                          "type": "minecraft:condition",
+                          "value": {
+                           "PublicBukkitValues": {
+                            "slimetinker:st_material_rod": "COBALT"
+                           }
+                          }
+                         },
+                         "on_true": {
+                          "model": "slimetinker:tools/rod/sword/nickel",
+                          "type": "minecraft:model"
+                         },
+                         "predicate": "minecraft:custom_data",
+                         "property": "minecraft:component",
+                         "type": "minecraft:condition",
+                         "value": {
+                          "PublicBukkitValues": {
+                           "slimetinker:st_material_rod": "NICKEL"
+                          }
+                         }
+                        },
+                        "on_true": {
+                         "model": "slimetinker:tools/rod/sword/aluminum_brass",
+                         "type": "minecraft:model"
+                        },
+                        "predicate": "minecraft:custom_data",
+                        "property": "minecraft:component",
+                        "type": "minecraft:condition",
+                        "value": {
+                         "PublicBukkitValues": {
+                          "slimetinker:st_material_rod": "ALUMINUM_BRASS"
+                         }
+                        }
+                       },
+                       "on_true": {
+                        "model": "slimetinker:tools/rod/sword/brass",
+                        "type": "minecraft:model"
+                       },
+                       "predicate": "minecraft:custom_data",
+                       "property": "minecraft:component",
+                       "type": "minecraft:condition",
+                       "value": {
+                        "PublicBukkitValues": {
+                         "slimetinker:st_material_rod": "BRASS"
+                        }
+                       }
+                      },
+                      "on_true": {
+                       "model": "slimetinker:tools/rod/sword/billon",
+                       "type": "minecraft:model"
+                      },
+                      "predicate": "minecraft:custom_data",
+                      "property": "minecraft:component",
+                      "type": "minecraft:condition",
+                      "value": {
+                       "PublicBukkitValues": {
+                        "slimetinker:st_material_rod": "BILLON"
+                       }
+                      }
+                     },
+                     "on_true": {
+                      "model": "slimetinker:tools/rod/sword/solder",
+                      "type": "minecraft:model"
+                     },
+                     "predicate": "minecraft:custom_data",
+                     "property": "minecraft:component",
+                     "type": "minecraft:condition",
+                     "value": {
+                      "PublicBukkitValues": {
+                       "slimetinker:st_material_rod": "SOLDER"
+                      }
+                     }
+                    },
+                    "on_true": {
+                     "model": "slimetinker:tools/rod/sword/corinthian_bronze",
+                     "type": "minecraft:model"
+                    },
+                    "predicate": "minecraft:custom_data",
+                    "property": "minecraft:component",
+                    "type": "minecraft:condition",
+                    "value": {
+                     "PublicBukkitValues": {
+                      "slimetinker:st_material_rod": "CORINTHIAN_BRONZE"
+                     }
+                    }
+                   },
+                   "on_true": {
+                    "model": "slimetinker:tools/rod/sword/hardened_metal",
+                    "type": "minecraft:model"
+                   },
+                   "predicate": "minecraft:custom_data",
+                   "property": "minecraft:component",
+                   "type": "minecraft:condition",
+                   "value": {
+                    "PublicBukkitValues": {
+                     "slimetinker:st_material_rod": "HARDENED_METAL"
+                    }
+                   }
+                  },
+                  "on_true": {
+                   "model": "slimetinker:tools/rod/sword/aluminum_bronze",
+                   "type": "minecraft:model"
+                  },
+                  "predicate": "minecraft:custom_data",
+                  "property": "minecraft:component",
+                  "type": "minecraft:condition",
+                  "value": {
+                   "PublicBukkitValues": {
+                    "slimetinker:st_material_rod": "ALUMINUM_BRONZE"
+                   }
+                  }
+                 },
+                 "on_true": {
+                  "model": "slimetinker:tools/rod/sword/bronze",
+                  "type": "minecraft:model"
+                 },
+                 "predicate": "minecraft:custom_data",
+                 "property": "minecraft:component",
+                 "type": "minecraft:condition",
+                 "value": {
+                  "PublicBukkitValues": {
+                   "slimetinker:st_material_rod": "BRONZE"
+                  }
+                 }
+                },
+                "on_true": {
+                 "model": "slimetinker:tools/rod/sword/duralium",
+                 "type": "minecraft:model"
+                },
+                "predicate": "minecraft:custom_data",
+                "property": "minecraft:component",
+                "type": "minecraft:condition",
+                "value": {
+                 "PublicBukkitValues": {
+                  "slimetinker:st_material_rod": "DURALIUM"
+                 }
+                }
+               },
+               "on_true": {
+                "model": "slimetinker:tools/rod/sword/damascus_steel",
+                "type": "minecraft:model"
+               },
+               "predicate": "minecraft:custom_data",
+               "property": "minecraft:component",
+               "type": "minecraft:condition",
+               "value": {
+                "PublicBukkitValues": {
+                 "slimetinker:st_material_rod": "DAMASCUS_STEEL"
+                }
+               }
+              },
+              "on_true": {
+               "model": "slimetinker:tools/rod/sword/steel",
+               "type": "minecraft:model"
+              },
+              "predicate": "minecraft:custom_data",
+              "property": "minecraft:component",
+              "type": "minecraft:condition",
+              "value": {
+               "PublicBukkitValues": {
+                "slimetinker:st_material_rod": "STEEL"
+               }
+              }
+             },
+             "on_true": {
+              "model": "slimetinker:tools/rod/sword/magnesium",
+              "type": "minecraft:model"
+             },
+             "predicate": "minecraft:custom_data",
+             "property": "minecraft:component",
+             "type": "minecraft:condition",
+             "value": {
+              "PublicBukkitValues": {
+               "slimetinker:st_material_rod": "MAGNESIUM"
+              }
+             }
+            },
+            "on_true": {
+             "model": "slimetinker:tools/rod/sword/zinc",
+             "type": "minecraft:model"
+            },
+            "predicate": "minecraft:custom_data",
+            "property": "minecraft:component",
+            "type": "minecraft:condition",
+            "value": {
+             "PublicBukkitValues": {
+              "slimetinker:st_material_rod": "ZINC"
+             }
+            }
+           },
+           "on_true": {
+            "model": "slimetinker:tools/rod/sword/tin",
+            "type": "minecraft:model"
+           },
+           "predicate": "minecraft:custom_data",
+           "property": "minecraft:component",
+           "type": "minecraft:condition",
+           "value": {
+            "PublicBukkitValues": {
+             "slimetinker:st_material_rod": "TIN"
+            }
+           }
+          },
+          "on_true": {
+           "model": "slimetinker:tools/rod/sword/aluminum",
+           "type": "minecraft:model"
+          },
+          "predicate": "minecraft:custom_data",
+          "property": "minecraft:component",
+          "type": "minecraft:condition",
+          "value": {
+           "PublicBukkitValues": {
+            "slimetinker:st_material_rod": "ALUMINUM"
+           }
+          }
+         },
+         "on_true": {
+          "model": "slimetinker:tools/rod/sword/silver",
+          "type": "minecraft:model"
+         },
+         "predicate": "minecraft:custom_data",
+         "property": "minecraft:component",
+         "type": "minecraft:condition",
+         "value": {
+          "PublicBukkitValues": {
+           "slimetinker:st_material_rod": "SILVER"
+          }
+         }
+        },
+        "on_true": {
+         "model": "slimetinker:tools/rod/sword/lead",
+         "type": "minecraft:model"
+        },
+        "predicate": "minecraft:custom_data",
+        "property": "minecraft:component",
+        "type": "minecraft:condition",
+        "value": {
+         "PublicBukkitValues": {
+          "slimetinker:st_material_rod": "LEAD"
+         }
+        }
+       },
+       "on_true": {
+        "model": "slimetinker:tools/rod/sword/copper",
+        "type": "minecraft:model"
+       },
+       "predicate": "minecraft:custom_data",
+       "property": "minecraft:component",
+       "type": "minecraft:condition",
+       "value": {
+        "PublicBukkitValues": {
+         "slimetinker:st_material_rod": "COPPER"
+        }
+       }
+      },
+      "on_true": {
+       "model": "slimetinker:tools/rod/sword/gold",
+       "type": "minecraft:model"
+      },
+      "predicate": "minecraft:custom_data",
+      "property": "minecraft:component",
+      "type": "minecraft:condition",
+      "value": {
+       "PublicBukkitValues": {
+        "slimetinker:st_material_rod": "GOLD"
+       }
+      }
+     },
+     "on_true": {
+      "model": "slimetinker:tools/rod/sword/iron",
+      "type": "minecraft:model"
+     },
+     "predicate": "minecraft:custom_data",
+     "property": "minecraft:component",
+     "type": "minecraft:condition",
+     "value": {
+      "PublicBukkitValues": {
+       "slimetinker:st_material_rod": "IRON"
+      }
+     }
+    },
+    {
+     "on_false": {
+      "on_false": {
+       "on_false": {
+        "on_false": {
+         "on_false": {
+          "on_false": {
+           "on_false": {
+            "on_false": {
+             "on_false": {
+              "on_false": {
+               "on_false": {
+                "on_false": {
+                 "on_false": {
+                  "on_false": {
+                   "on_false": {
+                    "on_false": {
+                     "on_false": {
+                      "on_false": {
+                       "on_false": {
+                        "on_false": {
+                         "on_false": {
+                          "on_false": {
+                           "on_false": {
+                            "on_false": {
+                             "on_false": {
+                              "on_false": {
+                               "on_false": {
+                                "model": "@",
+                                "type": "minecraft:model"
+                               },
+                               "on_true": {
+                                "model": "slimetinker:tools/head/sword/smithium",
+                                "type": "minecraft:model"
+                               },
+                               "predicate": "minecraft:custom_data",
+                               "property": "minecraft:component",
+                               "type": "minecraft:condition",
+                               "value": {
+                                "PublicBukkitValues": {
+                                 "slimetinker:st_material_head": "SMITHIUM"
+                                }
+                               }
+                              },
+                              "on_true": {
+                               "model": "slimetinker:tools/head/sword/niceinium",
+                               "type": "minecraft:model"
+                              },
+                              "predicate": "minecraft:custom_data",
+                              "property": "minecraft:component",
+                              "type": "minecraft:condition",
+                              "value": {
+                               "PublicBukkitValues": {
+                                "slimetinker:st_material_head": "NICEINIUM"
+                               }
+                              }
+                             },
+                             "on_true": {
+                              "model": "slimetinker:tools/head/sword/boomerite",
+                              "type": "minecraft:model"
+                             },
+                             "predicate": "minecraft:custom_data",
+                             "property": "minecraft:component",
+                             "type": "minecraft:condition",
+                             "value": {
+                              "PublicBukkitValues": {
+                               "slimetinker:st_material_head": "BOOMERITE"
+                              }
+                             }
+                            },
+                            "on_true": {
+                             "model": "slimetinker:tools/head/sword/ferrosilicon",
+                             "type": "minecraft:model"
+                            },
+                            "predicate": "minecraft:custom_data",
+                            "property": "minecraft:component",
+                            "type": "minecraft:condition",
+                            "value": {
+                             "PublicBukkitValues": {
+                              "slimetinker:st_material_head": "FERROSILICON"
+                             }
+                            }
+                           },
+                           "on_true": {
+                            "model": "slimetinker:tools/head/sword/reinforced_alloy",
+                            "type": "minecraft:model"
+                           },
+                           "predicate": "minecraft:custom_data",
+                           "property": "minecraft:component",
+                           "type": "minecraft:condition",
+                           "value": {
+                            "PublicBukkitValues": {
+                             "slimetinker:st_material_head": "REINFORCED_ALLOY"
+                            }
+                           }
+                          },
+                          "on_true": {
+                           "model": "slimetinker:tools/head/sword/cobalt",
+                           "type": "minecraft:model"
+                          },
+                          "predicate": "minecraft:custom_data",
+                          "property": "minecraft:component",
+                          "type": "minecraft:condition",
+                          "value": {
+                           "PublicBukkitValues": {
+                            "slimetinker:st_material_head": "COBALT"
+                           }
+                          }
+                         },
+                         "on_true": {
+                          "model": "slimetinker:tools/head/sword/nickel",
+                          "type": "minecraft:model"
+                         },
+                         "predicate": "minecraft:custom_data",
+                         "property": "minecraft:component",
+                         "type": "minecraft:condition",
+                         "value": {
+                          "PublicBukkitValues": {
+                           "slimetinker:st_material_head": "NICKEL"
+                          }
+                         }
+                        },
+                        "on_true": {
+                         "model": "slimetinker:tools/head/sword/aluminum_brass",
+                         "type": "minecraft:model"
+                        },
+                        "predicate": "minecraft:custom_data",
+                        "property": "minecraft:component",
+                        "type": "minecraft:condition",
+                        "value": {
+                         "PublicBukkitValues": {
+                          "slimetinker:st_material_head": "ALUMINUM_BRASS"
+                         }
+                        }
+                       },
+                       "on_true": {
+                        "model": "slimetinker:tools/head/sword/brass",
+                        "type": "minecraft:model"
+                       },
+                       "predicate": "minecraft:custom_data",
+                       "property": "minecraft:component",
+                       "type": "minecraft:condition",
+                       "value": {
+                        "PublicBukkitValues": {
+                         "slimetinker:st_material_head": "BRASS"
+                        }
+                       }
+                      },
+                      "on_true": {
+                       "model": "slimetinker:tools/head/sword/billon",
+                       "type": "minecraft:model"
+                      },
+                      "predicate": "minecraft:custom_data",
+                      "property": "minecraft:component",
+                      "type": "minecraft:condition",
+                      "value": {
+                       "PublicBukkitValues": {
+                        "slimetinker:st_material_head": "BILLON"
+                       }
+                      }
+                     },
+                     "on_true": {
+                      "model": "slimetinker:tools/head/sword/solder",
+                      "type": "minecraft:model"
+                     },
+                     "predicate": "minecraft:custom_data",
+                     "property": "minecraft:component",
+                     "type": "minecraft:condition",
+                     "value": {
+                      "PublicBukkitValues": {
+                       "slimetinker:st_material_head": "SOLDER"
+                      }
+                     }
+                    },
+                    "on_true": {
+                     "model": "slimetinker:tools/head/sword/corinthian_bronze",
+                     "type": "minecraft:model"
+                    },
+                    "predicate": "minecraft:custom_data",
+                    "property": "minecraft:component",
+                    "type": "minecraft:condition",
+                    "value": {
+                     "PublicBukkitValues": {
+                      "slimetinker:st_material_head": "CORINTHIAN_BRONZE"
+                     }
+                    }
+                   },
+                   "on_true": {
+                    "model": "slimetinker:tools/head/sword/hardened_metal",
+                    "type": "minecraft:model"
+                   },
+                   "predicate": "minecraft:custom_data",
+                   "property": "minecraft:component",
+                   "type": "minecraft:condition",
+                   "value": {
+                    "PublicBukkitValues": {
+                     "slimetinker:st_material_head": "HARDENED_METAL"
+                    }
+                   }
+                  },
+                  "on_true": {
+                   "model": "slimetinker:tools/head/sword/aluminum_bronze",
+                   "type": "minecraft:model"
+                  },
+                  "predicate": "minecraft:custom_data",
+                  "property": "minecraft:component",
+                  "type": "minecraft:condition",
+                  "value": {
+                   "PublicBukkitValues": {
+                    "slimetinker:st_material_head": "ALUMINUM_BRONZE"
+                   }
+                  }
+                 },
+                 "on_true": {
+                  "model": "slimetinker:tools/head/sword/bronze",
+                  "type": "minecraft:model"
+                 },
+                 "predicate": "minecraft:custom_data",
+                 "property": "minecraft:component",
+                 "type": "minecraft:condition",
+                 "value": {
+                  "PublicBukkitValues": {
+                   "slimetinker:st_material_head": "BRONZE"
+                  }
+                 }
+                },
+                "on_true": {
+                 "model": "slimetinker:tools/head/sword/duralium",
+                 "type": "minecraft:model"
+                },
+                "predicate": "minecraft:custom_data",
+                "property": "minecraft:component",
+                "type": "minecraft:condition",
+                "value": {
+                 "PublicBukkitValues": {
+                  "slimetinker:st_material_head": "DURALIUM"
+                 }
+                }
+               },
+               "on_true": {
+                "model": "slimetinker:tools/head/sword/damascus_steel",
+                "type": "minecraft:model"
+               },
+               "predicate": "minecraft:custom_data",
+               "property": "minecraft:component",
+               "type": "minecraft:condition",
+               "value": {
+                "PublicBukkitValues": {
+                 "slimetinker:st_material_head": "DAMASCUS_STEEL"
+                }
+               }
+              },
+              "on_true": {
+               "model": "slimetinker:tools/head/sword/steel",
+               "type": "minecraft:model"
+              },
+              "predicate": "minecraft:custom_data",
+              "property": "minecraft:component",
+              "type": "minecraft:condition",
+              "value": {
+               "PublicBukkitValues": {
+                "slimetinker:st_material_head": "STEEL"
+               }
+              }
+             },
+             "on_true": {
+              "model": "slimetinker:tools/head/sword/magnesium",
+              "type": "minecraft:model"
+             },
+             "predicate": "minecraft:custom_data",
+             "property": "minecraft:component",
+             "type": "minecraft:condition",
+             "value": {
+              "PublicBukkitValues": {
+               "slimetinker:st_material_head": "MAGNESIUM"
+              }
+             }
+            },
+            "on_true": {
+             "model": "slimetinker:tools/head/sword/zinc",
+             "type": "minecraft:model"
+            },
+            "predicate": "minecraft:custom_data",
+            "property": "minecraft:component",
+            "type": "minecraft:condition",
+            "value": {
+             "PublicBukkitValues": {
+              "slimetinker:st_material_head": "ZINC"
+             }
+            }
+           },
+           "on_true": {
+            "model": "slimetinker:tools/head/sword/tin",
+            "type": "minecraft:model"
+           },
+           "predicate": "minecraft:custom_data",
+           "property": "minecraft:component",
+           "type": "minecraft:condition",
+           "value": {
+            "PublicBukkitValues": {
+             "slimetinker:st_material_head": "TIN"
+            }
+           }
+          },
+          "on_true": {
+           "model": "slimetinker:tools/head/sword/aluminum",
+           "type": "minecraft:model"
+          },
+          "predicate": "minecraft:custom_data",
+          "property": "minecraft:component",
+          "type": "minecraft:condition",
+          "value": {
+           "PublicBukkitValues": {
+            "slimetinker:st_material_head": "ALUMINUM"
+           }
+          }
+         },
+         "on_true": {
+          "model": "slimetinker:tools/head/sword/silver",
+          "type": "minecraft:model"
+         },
+         "predicate": "minecraft:custom_data",
+         "property": "minecraft:component",
+         "type": "minecraft:condition",
+         "value": {
+          "PublicBukkitValues": {
+           "slimetinker:st_material_head": "SILVER"
+          }
+         }
+        },
+        "on_true": {
+         "model": "slimetinker:tools/head/sword/lead",
+         "type": "minecraft:model"
+        },
+        "predicate": "minecraft:custom_data",
+        "property": "minecraft:component",
+        "type": "minecraft:condition",
+        "value": {
+         "PublicBukkitValues": {
+          "slimetinker:st_material_head": "LEAD"
+         }
+        }
+       },
+       "on_true": {
+        "model": "slimetinker:tools/head/sword/copper",
+        "type": "minecraft:model"
+       },
+       "predicate": "minecraft:custom_data",
+       "property": "minecraft:component",
+       "type": "minecraft:condition",
+       "value": {
+        "PublicBukkitValues": {
+         "slimetinker:st_material_head": "COPPER"
+        }
+       }
+      },
+      "on_true": {
+       "model": "slimetinker:tools/head/sword/gold",
+       "type": "minecraft:model"
+      },
+      "predicate": "minecraft:custom_data",
+      "property": "minecraft:component",
+      "type": "minecraft:condition",
+      "value": {
+       "PublicBukkitValues": {
+        "slimetinker:st_material_head": "GOLD"
+       }
+      }
+     },
+     "on_true": {
+      "model": "slimetinker:tools/head/sword/iron",
+      "type": "minecraft:model"
+     },
+     "predicate": "minecraft:custom_data",
+     "property": "minecraft:component",
+     "type": "minecraft:condition",
+     "value": {
+      "PublicBukkitValues": {
+       "slimetinker:st_material_head": "IRON"
+      }
+     }
+    },
+    {
+     "on_false": {
+      "on_false": {
+       "on_false": {
+        "on_false": {
+         "on_false": {
+          "on_false": {
+           "on_false": {
+            "on_false": {
+             "on_false": {
+              "type": "minecraft:empty"
+             },
+             "on_true": {
+              "model": "slimetinker:tools/bind/sword/weeping_vine",
+              "type": "minecraft:model"
+             },
+             "predicate": "minecraft:custom_data",
+             "property": "minecraft:component",
+             "type": "minecraft:condition",
+             "value": {
+              "PublicBukkitValues": {
+               "slimetinker:st_material_binder": "WEEPING_VINE"
+              }
+             }
+            },
+            "on_true": {
+             "model": "slimetinker:tools/bind/sword/warped_root",
+             "type": "minecraft:model"
+            },
+            "predicate": "minecraft:custom_data",
+            "property": "minecraft:component",
+            "type": "minecraft:condition",
+            "value": {
+             "PublicBukkitValues": {
+              "slimetinker:st_material_binder": "WARPED_ROOT"
+             }
+            }
+           },
+           "on_true": {
+            "model": "slimetinker:tools/bind/sword/vine",
+            "type": "minecraft:model"
+           },
+           "predicate": "minecraft:custom_data",
+           "property": "minecraft:component",
+           "type": "minecraft:condition",
+           "value": {
+            "PublicBukkitValues": {
+             "slimetinker:st_material_binder": "VINE"
+            }
+           }
+          },
+          "on_true": {
+           "model": "slimetinker:tools/bind/sword/twisted_vine",
+           "type": "minecraft:model"
+          },
+          "predicate": "minecraft:custom_data",
+          "property": "minecraft:component",
+          "type": "minecraft:condition",
+          "value": {
+           "PublicBukkitValues": {
+            "slimetinker:st_material_binder": "TWISTED_VINE"
+           }
+          }
+         },
+         "on_true": {
+          "model": "slimetinker:tools/bind/sword/string",
+          "type": "minecraft:model"
+         },
+         "predicate": "minecraft:custom_data",
+         "property": "minecraft:component",
+         "type": "minecraft:condition",
+         "value": {
+          "PublicBukkitValues": {
+           "slimetinker:st_material_binder": "STRING"
+          }
+         }
+        },
+        "on_true": {
+         "model": "slimetinker:tools/bind/sword/slime",
+         "type": "minecraft:model"
+        },
+        "predicate": "minecraft:custom_data",
+        "property": "minecraft:component",
+        "type": "minecraft:condition",
+        "value": {
+         "PublicBukkitValues": {
+          "slimetinker:st_material_binder": "SLIME"
+         }
+        }
+       },
+       "on_true": {
+        "model": "slimetinker:tools/bind/sword/silicon",
+        "type": "minecraft:model"
+       },
+       "predicate": "minecraft:custom_data",
+       "property": "minecraft:component",
+       "type": "minecraft:condition",
+       "value": {
+        "PublicBukkitValues": {
+         "slimetinker:st_material_binder": "SILICON"
+        }
+       }
+      },
+      "on_true": {
+       "model": "slimetinker:tools/bind/sword/leather",
+       "type": "minecraft:model"
+      },
+      "predicate": "minecraft:custom_data",
+      "property": "minecraft:component",
+      "type": "minecraft:condition",
+      "value": {
+       "PublicBukkitValues": {
+        "slimetinker:st_material_binder": "LEATHER"
+       }
+      }
+     },
+     "on_true": {
+      "model": "slimetinker:tools/bind/sword/crimson_root",
+      "type": "minecraft:model"
+     },
+     "predicate": "minecraft:custom_data",
+     "property": "minecraft:component",
+     "type": "minecraft:condition",
+     "value": {
+      "PublicBukkitValues": {
+       "slimetinker:st_material_binder": "CRIMSON_ROOT"
+      }
+     }
+    }
+   ],
+   "type": "minecraft:composite"
+  },
+  "bases": {
+   "diamond_sword": [
+    "slimetinker:tools/rod/sword/diamond_sword",
+    "slimetinker:tools/head/sword/diamond_blade",
+    null
+   ],
+   "golden_sword": [
+    "slimetinker:tools/rod/sword/gold_sword",
+    "slimetinker:tools/head/sword/gold_blade",
+    null
+   ],
+   "iron_sword": [
+    "slimetinker:tools/rod/sword/iron_sword",
+    "slimetinker:tools/head/sword/iron_blade",
+    null
+   ],
+   "netherite_sword": [
+    "slimetinker:tools/rod/sword/netherite_sword",
+    "slimetinker:tools/head/sword/netherite_blade",
+    null
+   ],
+   "stone_sword": [
+    "slimetinker:tools/rod/sword/stone_sword",
+    "slimetinker:tools/head/sword/stone_blade",
+    null
+   ],
+   "wooden_sword": [
+    "slimetinker:tools/rod/sword/wooden_sword",
+    "slimetinker:tools/head/sword/wooden_blade",
+    null
+   ]
+  }
+ }
+}

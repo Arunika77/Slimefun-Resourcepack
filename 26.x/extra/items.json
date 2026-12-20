@@ -16,5 +16,7 @@
 {"id": "BOTTOMLESS_FLUFFY_BARREL", "base": "respawn_anchor", "model": {"type": "model", "model": "fluffymachines:barrels/bottomless_fluffy_barrel"}},
 {"id": "STRAINER_BASE", "base": "sandstone_wall", "model": {"type": "model", "model": "infinityexpansion:machines/strainer_base"}},
 {"id": "BIG_FLUFFY_BARREL", "base": "smoker", "model": {"type": "model", "model": "fluffymachines:barrels/big_fluffy_barrel"}},
-{"id": "CELESTIAL_PANEL", "base": "yellow_glazed_terracotta", "model": {"type": "model", "model": "infinityexpansion:machines/solar_panel_3"}}
+{"id": "CELESTIAL_PANEL", "base": "yellow_glazed_terracotta", "model": {"type": "model", "model": "infinityexpansion:machines/solar_panel_3"}},
+{"id": "SLIMEFUN_GUIDE", "base": "enchanted_book", "data": {"PublicBukkitValues": {"slimefun:slimefun_guide_mode": "SURVIVAL_MODE"}}, "model": {"type": "model", "model": "slimefun:slimefun/gui/slimefun_guide"}},
+{"id": "SLIMEFUN_GUIDE", "base": "enchanted_book", "data": {"PublicBukkitValues": {"slimefun:slimefun_guide_mode": "CHEAT_MODE"}}, "model": {"type": "model", "model": "slimefun:slimefun/gui/slimefun_cheat"}}
 ]

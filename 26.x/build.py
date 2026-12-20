@@ -26,6 +26,16 @@ ITEMS = "assets/minecraft/items/"
 HERE = Path(__file__).parent
 NAMES = json.loads((HERE / "names.json").read_text(encoding="utf8"))
 EXTRA = json.loads((HERE / "extra/items.json").read_text(encoding="utf8"))
+TOOLS = {}  # base item -> rule for assembled SlimeTinker tools, drawn in layers from the materials they are made of
+for kind, tool in json.loads((HERE / "extra/tools.json").read_text(encoding="utf8")).items():
+    for base, defaults in tool["bases"].items():
+        rule = json.loads(json.dumps(tool["model"]))
+        for layer, default in zip(rule["models"], defaults):
+            while layer["type"] == "minecraft:condition":
+                layer = layer["on_false"]
+            if default:
+                layer["model"] = default
+        TOOLS[base] = (kind, rule)
 CHAIN = 40  # base items with at most this many IDs also get a rule that ignores extra item data
 
 
@@ -86,7 +96,7 @@ by_id = collections.defaultdict(dict)  # base item -> {exact item data: (id, mod
 
 def add_id(base, item, model, data=None):
     if from_pack(model):
-        for d in [{"PublicBukkitValues": {"slimefun:slimefun_item": item}}] + ([data] if data else []):
+        for d in [data] if data and "slimefun:slimefun_item" not in data["PublicBukkitValues"] else [{"PublicBukkitValues": {"slimefun:slimefun_item": item}}] + ([data] if data else []):
             by_id[base].setdefault(json.dumps(d, sort_keys=True), (item, model))
 
 
@@ -135,7 +145,7 @@ def by_lore(rows):
 
 
 with zipfile.ZipFile(client) as jar:
-    for base in sorted(set(entries) | set(cases) | set(by_id)):
+    for base in sorted(set(entries) | set(cases) | set(by_id) | set(TOOLS)):
         vanilla = json.loads(jar.read(f"{ITEMS}{base}.json"))
         model = vanilla["model"]
         single = {i: m for i, m in by_id[base].values()}
@@ -153,6 +163,12 @@ with zipfile.ZipFile(client) as jar:
             model = {"type": "minecraft:select", "property": "minecraft:component",
                      "component": "minecraft:custom_data", "fallback": model,
                      "cases": [{"when": json.loads(k), "model": m} for k, (_, m) in by_id[base].items()]}
+        if base in TOOLS:
+            kind, rule = TOOLS[base]
+            model = {"type": "minecraft:condition", "property": "minecraft:component",
+                     "predicate": "minecraft:custom_data",
+                     "value": {"PublicBukkitValues": {"slimetinker:st_tool_type": kind}},
+                     "on_true": rule, "on_false": model}
         if base in entries:
             model = {"type": "minecraft:range_dispatch", "property": "minecraft:custom_model_data", "index": 0,
                      "fallback": model,
