@@ -50,6 +50,10 @@ Warning: Most of the textures are from the internet, all right reserved to the o
 
 ------
 
+> [!NOTE]
+> This is a fork. [`26.x/`](../26.x) builds an unofficial version for Minecraft 26.2 and 26.3 that does not
+> need `item-models.yml` on the server.
+
 ## 🌠 Recommand Mods
 
 | Mod | Description |
