@@ -15,6 +15,11 @@ contains the build script and a list of item names.
   ExtraGear, Bump, FluffyMachines, FoxyMachines and GeneticChickengineering.
 - Vanilla items keep the look they have in 26.x.
 
+## Download
+
+Get `Slimefun-Resourcepack-26.x.zip` from the [releases of this fork](https://github.com/Arunika77/Slimefun-Resourcepack/releases) and put it in
+`.minecraft/resourcepacks`.
+
 ## Build
 
 You need Python 3.9 or newer, `Slimefun-ResourcePack.zip` and `item-models.zip` from the v1.9.0 release, and the Minecraft
